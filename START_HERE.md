@@ -26,7 +26,7 @@ You can find them as you go, but setup is quicker with them to hand:
 
 **1. Clone or download this folder and put it somewhere sensible.** Use a folder you're happy to
 give an AI assistant access to, for example `Documents/ai_work/my-brand-design`. Keep a clean copy
-of the repo (or clone it again) as your blank for the next project.
+of the repo (or clone it again) as your template for the next project.
 
 **2. Open the folder in an AI assistant that can work with files.** We recommend the Claude desktop
 app:

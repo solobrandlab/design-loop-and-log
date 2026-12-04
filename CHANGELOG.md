@@ -3,6 +3,11 @@
 What changed in each version of the kit. Newest first. To update a project, see
 `playbooks/new-project.md`, "Updating the kit".
 
+## 0.3.2 (2026-12-04)
+
+- The untouched copy of the kit kept for future projects is now called the template, in a folder
+  named `design-loop-and-log-template`. A fresh download from GitHub works as a template too.
+
 ## 0.3.1 (2026-12-04)
 
 - American English spelling throughout (color, license, organization, behavior, gray, centered).

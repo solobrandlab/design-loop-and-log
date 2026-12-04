@@ -22,10 +22,11 @@ settled design get the checks (render, measure) and nothing more.
 
 ## A new client or a new brand
 
-Each client gets their own copy of the **blank** kit, never a copy of another client's folder:
+Each client gets their own copy of the **template**, never a copy of another client's folder:
 their brand, logs and decisions must not leak into each other.
 
-1. Find the blank: the `design-loop-and-log-blank` folder made in setup step 1, or the original download.
+1. Find the template: the `design-loop-and-log-template` folder made in setup step 1, or a fresh
+   download from https://github.com/solobrandlab/design-loop-and-log.
 2. Copy it to a new folder named for the client (for example `ai_work/clients/acme-site`).
 3. Open the new folder in the AI assistant and paste the first message from `START_HERE.md`.
 
@@ -36,11 +37,11 @@ move `v1/`, `v2/`… and old renders to `archive/`, start fresh logs (keep one l
 it came from), and rewrite `02_brief.md` and `goals.md`. The design system, tokens, components and
 bar stay.
 
-## Improving the blank
+## Improving the template
 
 When a project teaches something every future project should have (a house rule, a better critic
-question, a new component that isn't brand-specific), offer to add it to the blank copy too. Keep
-the blank free of any one client's brand, names and content.
+question, a new component that isn't brand-specific), offer to add it to the template too. Keep
+the template free of any one client's brand, names and content.
 
 ## Updating the kit
 

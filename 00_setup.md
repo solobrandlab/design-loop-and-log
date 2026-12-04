@@ -4,7 +4,7 @@ Your AI assistant ticks these off as you go (`- [x]`), following `playbooks/setu
 at any point: the next session picks up from the first unticked step. Expect 60 to 120 minutes in
 all, spread over as many sessions as you like.
 
-- [ ] 1. **Welcome.** What happens next, what to have handy, what is optional, and a blank copy of the kit kept for later.
+- [ ] 1. **Welcome.** What happens next, what to have handy, what is optional, and a template copy of the kit kept for later.
 - [ ] 2. **Computer ready.** Node.js installed, `npm run setup` done, `npm run doctor` passes. Version history on (recommended).
 - [ ] 3. **You and what we're designing.** You, the first piece (a page, a website, an ad or something else), who it's for and what it must get people to do. Fills `AGENTS.md` (top) and `02_brief.md`.
 - [ ] 4. **Your brand.** Your site captured and any brand files collected, or the start of a new brand.

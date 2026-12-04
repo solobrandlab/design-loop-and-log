@@ -1,6 +1,6 @@
 # Playbook: setup
 
-For you, the AI assistant. This turns the blank kit into the person's own design system: their
+For you, the AI assistant. This turns the fresh kit into the person's own design system: their
 brand, their audience, their standards, measurable goals for their first piece, and a sample in
 their look. Follow the steps in order. Tick each step in `00_setup.md` when it is done and add a
 one-line note under "Notes from setup". If a session ends mid-step, the next one restarts that step
@@ -32,10 +32,10 @@ Send one short message that covers:
    - **Image generation** for mockups. Costs a few cents per image on an OpenAI API account
      (separate from a ChatGPT subscription). Without it, they use real photos or placeholders.
    - **Testing on a real phone.**
-6. **Keep a blank copy.** Ask: "Is this folder for one specific project or brand? I'd like to keep
-   an untouched copy of the kit next to it, so you can start future projects from a clean blank.
+6. **Keep a template copy.** Ask: "Is this folder for one specific project or brand? I'd like to keep
+   an untouched copy of the kit next to it, so you can start future projects from a clean template.
    OK?" On yes, copy this whole folder (before changing anything) to a sibling folder named
-   `design-loop-and-log-blank`, without `node_modules/`, `.env` or `.git/`. If they kept the download
+   `design-loop-and-log-template`, without `node_modules/`, `.env` or `.git/`. If they kept the download
    zip, that works too: note where it is.
 
 Then go straight to step 2. The computer check is quick, and everything after it depends on it.
@@ -84,7 +84,7 @@ default and mark it as yours to revisit.
 **Batch A: you and the work**
 1. Who's it for: your own business, a client, or your employer?
 2. Do you design for one brand, or many clients? (Many clients means each gets their own copy of
-   the blank: see `playbooks/new-project.md`.)
+   the template: see `playbooks/new-project.md`.)
 3. How comfortable are you with tools like this: brand new, some, or very? (Record it in
    `AGENTS.md` and pitch your explanations to it.)
 

@@ -74,7 +74,7 @@ Read the playbook before doing the task. Each says when it applies.
 | Ads: "make ads", Meta, Facebook, Instagram, Stories, Reels, a social post or banner | `playbooks/ads.md` |
 | Image generation, "make an image", turning images on | `playbooks/images.md` |
 | Testing on iPhone, Android, Safari | `playbooks/phone-testing.md` |
-| A new page, a new client, a new project, keeping a blank copy | `playbooks/new-project.md` |
+| A new page, a new client, a new project, keeping a template copy | `playbooks/new-project.md` |
 
 In Claude Code, `/design-loop` also starts the Design Loop.
 
