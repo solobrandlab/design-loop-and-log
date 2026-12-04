@@ -1,7 +1,7 @@
 # Goals: [piece name]
 
 <!-- STATUS: BLANK. Filled in setup steps 6 and 7 (playbooks/goal-session.md). Later pieces get their
-     own copy of this file: goals_<piece>.md. -->
+     own copy of this file: goals_<piece>.md. Delete this line when signed off. -->
 
 **Signed off by:** [name], [YYYY-MM-DD]
 

@@ -3,6 +3,22 @@
 What changed in each version of the kit. Newest first. To update a project, see
 `playbooks/new-project.md`, "Updating the kit".
 
+## 0.3.3 (2026-12-04)
+
+Fixes from a full test of a fresh download.
+
+- `npm run serve` (and the Claude preview) no longer opens to "Not found": folders without an
+  index page show a clickable file list. Hidden files (`.env`, `.git`) are never served.
+- A copy cloned from GitHub: setup now unlinks it from the kit's repo (`git remote remove origin`)
+  so a person's work stays on their computer. The first checkpoint message uses the new name.
+- `02_brief.md` has a "Words (copy source)" section, which setup and the build rules already
+  pointed to.
+- The goal session now saves the craft critic's reference images to `12_design/references/`, and
+  removes the `STATUS: BLANK` line from `goals.md` and `bar.md` at sign-off (a leftover line made
+  the Design Loop think a critic was blind).
+- Smaller fixes: the ad goals file for a first piece, how to update to a new version, render file
+  names, the measure usage message, and a Windows file-name edge case in render.
+
 ## 0.3.2 (2026-12-04)
 
 - The untouched copy of the kit kept for future projects is now called the template, in a folder

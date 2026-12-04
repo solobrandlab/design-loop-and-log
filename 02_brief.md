@@ -1,6 +1,6 @@
 # Brief: [Project name]
 
-<!-- STATUS: BLANK. Filled in setup steps 3 to 5 (playbooks/setup.md). -->
+<!-- STATUS: BLANK. Filled in setup step 3 (playbooks/setup.md). Delete this line when filled. -->
 
 What we are making, for whom, by when, and what done looks like. The AI reads this to know where
 the design is heading, so the milestones matter as much as the goal.
@@ -45,6 +45,12 @@ Out (for now):
 | 4 | The Design Loop on the most important part | `loop_progress.md` | | | |
 | 5 | Review, teardown, next version | `12_design/teardown.md`, rulings logged | | | |
 | 6 | Handoff | `13_handoff/design_spec.md` | | | |
+
+## Words (copy source)
+
+- Where the words come from: [a copy document (link or path) / the person / drafted by the AI, then approved]
+- Who approves the words: [name]
+- Never say or claim: [legal, medical, financial, guarantees, anything else]
 
 ## Constraints
 

@@ -273,7 +273,7 @@ text and for borders of controls). `npm run measure` flags failures; record the 
 
 ## 16. What came from the references (layout only)
 
-- **[Reference name]** (`../11_design_direction/screenshots/…`). Taken: [layout ideas]. Not taken:
+- **[Reference name]** (`references/<letter>_<site>_<part>.png`). Taken: [layout ideas]. Not taken:
   [its colors, fonts, claims].
 
 ## 17. For the Design Loop

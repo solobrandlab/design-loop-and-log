@@ -92,7 +92,7 @@ Run from this folder. On Windows, if PowerShell says running scripts is disabled
 | `npm run render -- <ad> --size 1080x1350 --feed` | An ad at its exact size, plus phone feed previews (light and dark, or a Story mock for 9:16). |
 | `npm run measure -- <page> [width] --mark "<selector>"` | Measures a page against section 13 of the design system. |
 | `npm run measure -- <ad> --size 1080x1350` | Measures an ad: text sizes in the feed, text cover, safe zones, edges, contrast (section 19). |
-| `npm run serve` | Opens the folder at http://127.0.0.1:8765 for viewing in a browser. |
+| `npm run serve` | Serves the folder at http://127.0.0.1:8765: a clickable list of files, and the sample page. |
 | `npm run image -- <name> "<prompt>"` | Optional image generation (`playbooks/images.md`). |
 
 ## How to work here
@@ -110,7 +110,7 @@ Run from this folder. On Windows, if PowerShell says running scripts is disabled
   components. An ad links those plus `ads.css`. A component that doesn't exist yet is built in
   `specimen.html` (or the ad template) first and given a rule in `design-system.md`. Never hard-code
   a color, size or radius.
-- Words come from the copy source in `02_brief.md`. Never invent proof (numbers, reviews, ratings,
+- Words come from the copy source in `02_brief.md` ("Words"). Never invent proof (numbers, reviews, ratings,
   logos, quotes, client names). Unknowns become `[needs …]`.
 - **Checks, every time, before showing anything:** `npm run render`, `npm run measure` (at 390 and
   1440 for a page; with `--size` for an ad). Fix what fails, then show

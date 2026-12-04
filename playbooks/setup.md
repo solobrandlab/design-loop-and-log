@@ -35,8 +35,8 @@ Send one short message that covers:
 6. **Keep a template copy.** Ask: "Is this folder for one specific project or brand? I'd like to keep
    an untouched copy of the kit next to it, so you can start future projects from a clean template.
    OK?" On yes, copy this whole folder (before changing anything) to a sibling folder named
-   `design-loop-and-log-template`, without `node_modules/`, `.env` or `.git/`. If they kept the download
-   zip, that works too: note where it is.
+   `design-loop-and-log-template`, without `node_modules/`, `.env` or `.git/`. A fresh download from
+   https://github.com/solobrandlab/design-loop-and-log works as a template too.
 
 Then go straight to step 2. The computer check is quick, and everything after it depends on it.
 
@@ -56,8 +56,10 @@ Run `node --version`.
 **Version history (recommended).** Explain: "Version history (a tool called git) saves a checkpoint
 of every file each time we finish something, so you can always see or undo past changes. It stays
 on your computer. Nothing is uploaded." If `git --version` works, ask whether to turn it on, then
-run `git init` and make a first checkpoint (`git add -A`, `git commit -m "Start from Design System
-Kit <version>"`). If git is missing:
+run `git init` and make a first checkpoint (`git add -A`, `git commit -m "Start from Design Loop &
+Log <version>"`). If the folder was cloned from GitHub, version history is already on but still
+linked to the kit's public repo: run `git remote remove origin` so their work stays on their
+computer, then make the first checkpoint. If git is missing:
 - Mac: running `git --version` makes macOS offer to install the developer tools. They click Install.
 - Windows: download "Git for Windows" from https://git-scm.com/download/win and accept the defaults,
   then reopen the app.

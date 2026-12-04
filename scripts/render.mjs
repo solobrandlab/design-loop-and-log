@@ -41,7 +41,7 @@ const isUrl = /^https?:/i.test(input);
 // Files in 12_design are named by their path, so v1 and v2 (or two ad campaigns) never overwrite
 // each other: 12_design/home/v2/page.html -> home_v2_page, 12_design/ads/spring/v1/4x5.html -> ads_spring_v1_4x5.
 const local = isUrl ? '' : relative(resolve(ROOT, '12_design'), resolve(process.cwd(), input)).split('\\').join('/');
-const name = args.one('name', isUrl ? slug(input) : (!local.startsWith('..') && local.includes('/') ? local.replace(/\.html?$/i, '').split('/').join('_') : basename(input, extname(input))));
+const name = args.one('name', isUrl ? slug(input) : (!local.startsWith('..') && !/^[a-z]:/i.test(local) && local.includes('/') ? local.replace(/\.html?$/i, '').split('/').join('_') : basename(input, extname(input))));
 const url = toTarget(input, isUrl ? '' : args.one('query', ''));
 mkdirSync(out, { recursive: true });
 

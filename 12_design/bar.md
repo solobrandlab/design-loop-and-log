@@ -1,6 +1,6 @@
 # The bar: mechanisms a critic can check by looking
 
-<!-- STATUS: BLANK. Filled in setup step 7 (playbooks/goal-session.md) from your references. -->
+<!-- STATUS: BLANK. Filled in setup step 7 (playbooks/goal-session.md) from your references. Delete this line when signed off. -->
 
 **The craft critic reads this file plus the renders.** It is the quality bar, taken from real
 references and written as mechanisms a critic can check by looking at a render.

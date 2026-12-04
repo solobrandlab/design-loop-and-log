@@ -4,7 +4,7 @@
 //
 //   npm run capture -- https://example.com
 //   npm run capture -- https://example.com/pricing --name competitor-pricing
-//   npm run capture -- https://example.com --widths 390,768,1440
+//   npm run capture -- https://example.com --widths "390,768,1440"
 //
 // Writes to 11_design_direction/captures/<name>/:
 //   summary.md               read this first: the identity in plain tables

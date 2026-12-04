@@ -170,7 +170,12 @@ Show them a short summary, not the files:
 
 Ask: "Keep, change or drop any of these? Is the order right? The critics will hold the design to
 exactly this list." Make their changes, then record the sign-off at the top of the goals file and in
-the bar's sign-off log: **Signed off by [name], [date]**. Add a line to `01_project_log.md`.
+the bar's sign-off log: **Signed off by [name], [date]**, and delete the `STATUS: BLANK` line at the
+top of each file. Add a line to `01_project_log.md`.
+
+Then give the craft critic its pictures: for each reference in the bar, crop its best screenshot (from
+`11_design_direction/captures/` or `screenshots/`) to the part it is a reference for, and save it in
+`12_design/references/` as `<letter>_<site>_<part>.png`, for example `b_acme_hero_390.png`.
 
 Goals can change later. Changing a signed-off goal is a ruling: strike and mark it, as in `AGENTS.md`.
 

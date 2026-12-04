@@ -23,7 +23,7 @@ import { parseArgs, toTarget, launch, contextFor, scrollThrough, fail, ROOT } fr
 
 const args = parseArgs(process.argv.slice(2), ['mark', 'query', 'browser', 'prefix', 'size']);
 const [input, w] = args._;
-if (!input) fail('Usage: npm run measure -- <page.html or URL> [width] [--mark "<css selector>"] [--json]');
+if (!input) fail('Usage: npm run measure -- <page.html or URL> [width] [--mark "<css selector>"] [--query "?x=1"] [--json]\n       npm run measure -- <ad.html> --size 1080x1350');
 let ad = null;
 if (args.one('size')) {
   const m = /^(\d+)x(\d+)$/i.exec(args.one('size'));

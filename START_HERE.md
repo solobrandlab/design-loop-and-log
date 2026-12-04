@@ -14,7 +14,7 @@ with files in a folder.
 
 ## Have these ready
 
-You can find them as you go, but setup is quicker with them to hand:
+You can find them as you go, but setup is quicker with them on hand:
 
 - **What you want to design first:** a page, a whole website, or ads.
 - **Your website**, if you have one.

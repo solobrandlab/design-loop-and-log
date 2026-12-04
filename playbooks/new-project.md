@@ -45,6 +45,7 @@ the template free of any one client's brand, names and content.
 
 ## Updating the kit
 
-When a new version of the kit comes out, its `CHANGELOG.md` says what changed. Copy new or changed
-`playbooks/` and `scripts/` files into a project; don't overwrite the project's own
-`12_design/` files, logs or `AGENTS.md`. Then run `npm run setup` again.
+New versions are published at https://github.com/solobrandlab/design-loop-and-log/releases, and
+each one's `CHANGELOG.md` says what changed. Download the new version to a separate folder, then
+copy new or changed `playbooks/` and `scripts/` files into the project; don't overwrite the
+project's own `12_design/` files, logs or `AGENTS.md`. Then run `npm run setup` again.
