@@ -17,14 +17,14 @@ extra questions about the person and their brand. Read that playbook before step
 
 Send one short message that covers:
 
-1. What this is, in two sentences: a design system (the rules, colours, type and parts every page
+1. What this is, in two sentences: a design system (the rules, colors, type and parts every page
    and ad is built from) plus a way of working where AI builds a design, renders it, and independent
    AI critics check it against the person's own goals, rules and references until it passes.
 2. What setup will do and roughly how long: get the computer ready, ask what they're designing,
    look at their brand and one to three examples they admire, agree measurable goals, fill in the
    design system, and show a sample in their brand. 60 to 120 minutes, and they can stop any time.
 3. What to have handy (they can find things as you go): their website if they have one; brand
-   colours, fonts, logo files or a brand guide if they exist; one to three pages or ads they'd like
+   colors, fonts, logo files or a brand guide if they exist; one to three pages or ads they'd like
    theirs to be as good as.
 4. What happens after setup: their first real piece gets built and then improved by the Design
    Loop, so they see the whole method work once. After that, the loop is their choice.
@@ -35,7 +35,7 @@ Send one short message that covers:
 6. **Keep a blank copy.** Ask: "Is this folder for one specific project or brand? I'd like to keep
    an untouched copy of the kit next to it, so you can start future projects from a clean blank.
    OK?" On yes, copy this whole folder (before changing anything) to a sibling folder named
-   `design-system-blank`, without `node_modules/`, `.env` or `.git/`. If they kept the download
+   `design-loop-and-log-blank`, without `node_modules/`, `.env` or `.git/`. If they kept the download
    zip, that works too: note where it is.
 
 Then go straight to step 2. The computer check is quick, and everything after it depends on it.
@@ -110,7 +110,7 @@ Tick step 3.
 Ask:
 1. Do you have a website? (The address. If the first piece is for a page that already exists, that
    page too.)
-2. Optional: brand colours, fonts, logo files or a brand guide? Ask them to put files in
+2. Optional: brand colors, fonts, logo files or a brand guide? Ask them to put files in
    `12_design/assets/`, or tell you where they are. "None yet" is a fine answer.
 3. Anything the brand must always do, or must never do?
 
@@ -120,7 +120,7 @@ read it too. Note in `00_setup.md` where the guide and the site disagree; that i
 step 8.
 
 **If there's no brand yet,** ask for three words for how it should feel, the main competitors, and
-any colours or fonts they already like or hate. You'll propose brand directions in step 8. Capture
+any colors or fonts they already like or hate. You'll propose brand directions in step 8. Capture
 two competitors anyway: they show what the market looks like and what to avoid.
 
 Record where the brand lives in `AGENTS.md` ("Where things are true"). Tick step 4.
@@ -160,18 +160,18 @@ Remove the STATUS line at the top of each when done.
 - Every value in sections 1 to 4 gets a **From** entry naming where it came from (for example
   "site `.btn-primary` background", "brand guide p.4"). A value from nowhere is marked **Added**
   with the reason; list every Added value in section 0.
-- Typical Added values: an error colour (many brands have none), a darker shade of the accent so
-  small text passes contrast, a focus ring colour. Flag each one to the person.
+- Typical Added values: an error color (many brands have none), a darker shade of the accent so
+  small text passes contrast, a focus ring color. Flag each one to the person.
 - Fonts: load them in `tokens.css` (Google Fonts `@import`, or `@font-face` for files in
   `12_design/assets/fonts/`). If the font is paid and not available, pick the closest free match,
   mark it Added and tell them.
 
 **With no brand yet:**
-- Build two or three **directions**, each a complete set of token values (colours, fonts, radius,
+- Build two or three **directions**, each a complete set of token values (colors, fonts, radius,
   button style) with a one-line reason drawn from the interview and references. Make a copy of
   the specimen for each (`12_design/directions/a.html`, `b.html`, `c.html`) that links its own
   tokens file, render each at 390 and 1440, and show them side by side.
-- Ask them to pick one, or mix ("A's colours with B's type"). Record the choice and why in section
+- Ask them to pick one, or mix ("A's colors with B's type"). Record the choice and why in section
   18 and `01_project_log.md`. Values that came from a direction are marked **Added (direction A,
   chosen YYYY-MM-DD)**.
 - Use the references and the bar to shape the directions: the bar says what they admire, so each
@@ -185,7 +185,7 @@ Remove the STATUS line at the top of each when done.
 - Sections 5 to 14: fill what is known now (the build platform in 14, icon family in 11), mark
   the rest "set with the first page".
 - Show them a short list of the decisions that need them: each Added value, any conflict between
-  site and guide, colours left out on purpose. Record their answers in section 18 as
+  site and guide, colors left out on purpose. Record their answers in section 18 as
   **(Name, date)**.
 - If the first piece is an ad (or ads come soon), fill section 19 (Ads) from the ad goals and
   `ads.css`.
@@ -207,7 +207,7 @@ Rewrite `12_design/specimen.html` so it is theirs:
 Check it: `npm run render -- 12_design/specimen.html --query "?clean=1"`,
 and `npm run measure` at 390 and 1440 with the same query.
 Fix what fails. Then show both renders and ask:
-"Does this look like your brand? Point at anything that feels off: a colour, the type, the spacing,
+"Does this look like your brand? Point at anything that feels off: a color, the type, the spacing,
 a button." Every change they ask for is a ruling: update the rule (strike and mark) and the token,
 re-render, show again. Repeat until they say it looks right.
 

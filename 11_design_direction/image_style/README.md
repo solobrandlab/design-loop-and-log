@@ -12,7 +12,7 @@ prompt is sent as written.
   `npm run image -- <name> "<prompt>" --style people`.
 
 A style lock covers: photograph or illustration, and for which brand; the light; four to six
-colours from `../../12_design/design-system.md`; the mood in three words; lens and finish; and the
+colors from `../../12_design/design-system.md`; the mood in three words; lens and finish; and the
 hard nos (no text, no logos, no faces). Or ask your AI: "Write a style lock from the design system."
 
 Workflow: make a few images at `--quality low` with no lock, write the lock, tune it until one image

@@ -3,7 +3,7 @@
    banners). Each ad is one HTML file at its exact size, rendered with
    npm run render -- <file> --size 1080x1350 --feed
 
-   Colours and fonts come from tokens.css, so ads match the pages.
+   Colors and fonts come from tokens.css, so ads match the pages.
    Sizes here are in px for a 1080-wide canvas, because an ad is a
    fixed picture, not a page that reflows. Rules: design-system.md
    section 19. Templates: ad-template/.
@@ -63,7 +63,7 @@
 .ad--overlay .ad-sub,.ad--overlay .ad-fine{color:var(--ds-on-dark-body)}
 .ad--overlay .ad-cta{background:var(--ds-on-dark);color:var(--ds-dark)}
 
-/* Type only: no picture, one strong colour. */
+/* Type only: no picture, one strong color. */
 .ad--type{background:var(--ds-dark);justify-content:center}
 .ad--type .ad-headline{font-size:calc(var(--ad-headline) * 1.25);color:var(--ds-on-dark)}
 .ad--type .ad-sub,.ad--type .ad-fine{color:var(--ds-on-dark-body)}

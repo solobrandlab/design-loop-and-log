@@ -33,7 +33,7 @@ paragraph, and only when a loop is worth its cost:
 - before handoff or launch
 - when the person says something is off but can't say what
 
-Don't offer it for copy edits, small spacing or colour changes, fixing what the checks flagged, or
+Don't offer it for copy edits, small spacing or color changes, fixing what the checks flagged, or
 small changes to a settled design. "Skip the loop" always works.
 
 **The first time a loop runs in a project,** explain it before starting, in about three lines:
@@ -70,7 +70,7 @@ How to get a fresh context, by tool:
 |---|---|---|
 | Brief | The piece's goals file only (`12_design/goals.md` or `goals_<piece>.md`) | Does the piece do its job for the visitor or viewer? Ignores looks. |
 | System | `12_design/design-system.md` only, plus `npm run measure` | Does it follow the numbered rules? Rule by rule. |
-| Craft | `12_design/bar.md` and the renders, never the code | Is it as good as the reference? Side by side, unlabelled. |
+| Craft | `12_design/bar.md` and the renders, never the code | Is it as good as the reference? Side by side, unlabeled. |
 
 If one of these files is still blank (has `STATUS: BLANK` or lots of `[ ]`), that critic is blind.
 Say so and fill it in first (`playbooks/setup.md`), or have the person confirm they want to run
@@ -171,7 +171,7 @@ on the pieces that matter most; don't loop a whole page at once.
 ## What breaks it
 
 - A vague bar. The most common failure by far. Calibration catches it.
-- Goals nobody signed off, or critic questions the builder rewrote in its own favour.
+- Goals nobody signed off, or critic questions the builder rewrote in its own favor.
 - The builder judging its own work, or a critic that saw the builder's reasoning.
 - A soft craft critic, or scores instead of pass and fail.
 - A fixed number of rounds. The exit is passing, or a person stopping it.

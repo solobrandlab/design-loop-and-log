@@ -38,7 +38,7 @@ the Meta Ad Library (https://www.facebook.com/ads/library): search a brand they 
 competitor, and screenshot the ads they like into `11_design_direction/screenshots/ads/`.
 
 If the landing page exists, draft the ad's goals and bar from it: same offer, same key words, same
-colours and type. That's message match, and it's a goal in its own right.
+colors and type. That's message match, and it's a goal in its own right.
 
 ## Part 2. Build
 

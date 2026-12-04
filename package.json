@@ -1,6 +1,6 @@
 {
   "name": "design-loop-and-log",
-  "version": "0.3.0",
+  "version": "0.3.1",
   "private": true,
   "type": "module",
   "description": "A design system and AI design workflow you make your own, for web pages and static ads. Works with Claude Code, Codex and other AI agents that read AGENTS.md.",

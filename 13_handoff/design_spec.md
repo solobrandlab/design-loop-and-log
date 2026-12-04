@@ -13,6 +13,6 @@ What the build team needs. Written when a version is approved. One section per p
 - Content: [copy source]
 - Layout, phone and desktop:
 - Components used (by rule number):
-- Behaviour and states:
+- Behavior and states:
 - Assets: [paths, sizes, formats]
 - Build notes: [native in the platform / custom code / open question]

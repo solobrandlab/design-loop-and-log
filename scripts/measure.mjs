@@ -57,7 +57,7 @@ try {
     const top = el => Math.round(el.getBoundingClientRect().top + scrollY);
     const label = el => ((el.innerText || el.value || el.getAttribute('aria-label') || el.alt || el.tagName) + '').trim().replace(/\s+/g, ' ').slice(0, 32);
 
-    // Any CSS colour to [r, g, b, a] via a 1px canvas, so oklch, hsl and named colours all work.
+    // Any CSS color to [r, g, b, a] via a 1px canvas, so oklch, hsl and named colors all work.
     const cv = document.createElement('canvas'); cv.width = cv.height = 1;
     const cx = cv.getContext('2d', { willReadFrequently: true });
     const rgba = c => { cx.clearRect(0, 0, 1, 1); cx.fillStyle = '#000'; cx.fillStyle = c; cx.fillRect(0, 0, 1, 1); const d = cx.getImageData(0, 0, 1, 1).data; return [d[0], d[1], d[2], d[3] / 255]; };
@@ -65,9 +65,9 @@ try {
     const lum = c => { const v = c.slice(0, 3).map(x => { x /= 255; return x <= 0.03928 ? x / 12.92 : ((x + 0.055) / 1.055) ** 2.4; }); return 0.2126 * v[0] + 0.7152 * v[1] + 0.0722 * v[2]; };
     const ratio = (a, b) => { const [x, y] = [lum(a), lum(b)].sort((m, n) => n - m); return (x + 0.05) / (y + 0.05); };
     const hex = c => '#' + c.slice(0, 3).map(x => Math.round(x).toString(16).padStart(2, '0')).join('').toUpperCase();
-    // The colour behind an element: stack every ancestor's background. Images and gradients make it unknown.
+    // The color behind an element: stack every ancestor's background. Images and gradients make it unknown.
     // Layers that aren't ancestors (an absolutely placed photo, a ::after fade) also count: if one
-    // sits behind the text, the colour is unknown and goes on the "check by eye" list.
+    // sits behind the text, the color is unknown and goes on the "check by eye" list.
     const paints = e => ['::before', '::after'].some(p => { const ps = getComputedStyle(e, p); return ps.content !== 'none' && (ps.backgroundImage !== 'none' || rgba(ps.backgroundColor)[3] > 0); });
     const layerBehind = el => {
       const b = el.getBoundingClientRect();

@@ -18,7 +18,7 @@ You can find them as you go, but setup is quicker with them to hand:
 
 - **What you want to design first:** a page, a whole website, or ads.
 - **Your website**, if you have one.
-- **Your brand files**, if you have them: colours, fonts, logo, a brand guide. Optional.
+- **Your brand files**, if you have them: colors, fonts, logo, a brand guide. Optional.
 - **One to three examples you'd like yours to be as good as.** Specific pages or ads, not just
   "Apple's website". If you don't have any, the assistant will suggest some for you to pick from.
 
@@ -114,7 +114,7 @@ Close the session.
 | Where | What |
 |---|---|
 | `12_design/design-system.md` | Your rules, numbered and checkable |
-| `12_design/tokens.css` | Your colours, fonts and sizes as code |
+| `12_design/tokens.css` | Your colors, fonts and sizes as code |
 | `12_design/specimen.html` | Every part of your design on one page |
 | `12_design/goals.md`, `bar.md` | What a design must achieve, and what "good" looks like, both approved by you |
 | `12_design/ads/` | Your ads, built from the templates in `12_design/ad-template/` |

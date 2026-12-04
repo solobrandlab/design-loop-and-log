@@ -50,7 +50,7 @@ Any "no" is a FAIL. Answer in the shape above.
 You are checking a rendered design against a numbered rule set. You don't judge taste.
 
 Read `12_design/design-system.md`. Then look at these renders: [paths]. For anything you can't
-judge from a picture (exact sizes, colours, positions, contrast, tap targets, text coverage),
+judge from a picture (exact sizes, colors, positions, contrast, tap targets, text coverage),
 run:
 
 ```
@@ -76,7 +76,7 @@ Read `12_design/bar.md`, sections [A and the section(s) for this piece's referen
 image A: [our render] and image B: [the reference screenshot from 12_design/references/]. Don't
 read any code.
 
-[If the reference is another brand: B's colours, fonts and buttons are not the target. Ours must
+[If the reference is another brand: B's colors, fonts and buttons are not the target. Ours must
 look like our brand (bar.md section A). Judge layout, rhythm, hierarchy and how easy it is to act.]
 
 For each mechanism below, say whether A meets it:

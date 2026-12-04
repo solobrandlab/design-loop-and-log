@@ -3,6 +3,12 @@
 What changed in each version of the kit. Newest first. To update a project, see
 `playbooks/new-project.md`, "Updating the kit".
 
+## 0.3.1 (2026-12-04)
+
+- American English spelling throughout (color, license, organization, behavior, gray, centered).
+  One capture output field is renamed: `textColours` is now `textColors`.
+- The blank copy made in setup is now called `design-loop-and-log-blank`.
+
 ## 0.3.0 (2026-12-04)
 
 Public release.
@@ -10,7 +16,7 @@ Public release.
 - Renamed from Design System Kit to **Design Loop & Log**.
 - The copy check (`npm run check-copy`, `copy-rules.json`, `playbooks/copy-check.md`) and the
   optional SlopMonster linter have been removed.
-- Licence changed from a custom no-redistribution licence to MIT (copyright Ben Young).
+- License changed from a custom no-redistribution license to MIT (copyright Ben Young).
 - Credits now link to Matt Shumer's Gauntlet Loop: https://somethingbig.ai/gauntlet-loop
 
 ## 0.2.0 (2026-11-06)

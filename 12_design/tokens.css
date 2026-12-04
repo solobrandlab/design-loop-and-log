@@ -9,14 +9,14 @@
 
    Prefix --ds- keeps these from colliding with a website builder's own
    variables (Webflow, WordPress themes, Shopify, GoHighLevel all define their
-   own). Never hard-code a colour, size or radius in a page: use a token.
+   own). Never hard-code a color, size or radius in a page: use a token.
    ============================================================ */
 
 /* Fonts: none loaded by default (system fonts). Setup adds your brand's here, e.g.
    @import url("https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap"); */
 
 :root{
-  /* ---------- 1. Colour ---------- */
+  /* ---------- 1. Color ---------- */
   --ds-bg:#FAFAF8;            /* page ground */
   --ds-bg-2:#F0F0EB;          /* alternate sections, insets */
   --ds-surface:#FFFFFF;       /* cards, form fields, panels */

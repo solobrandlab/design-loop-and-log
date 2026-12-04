@@ -13,7 +13,7 @@ one campaign, or something else (an email header, a social post, a banner, a sli
 | What | File |
 |---|---|
 | What the piece must achieve (the brief critic) | `12_design/goals.md` for the first piece, `12_design/goals_<piece>.md` after that |
-| What "good" looks like (the craft critic) | `12_design/bar.md`, one section per reference, each labelled with the piece it applies to |
+| What "good" looks like (the craft critic) | `12_design/bar.md`, one section per reference, each labeled with the piece it applies to |
 | The references and why | `11_design_direction/swipe_file.md` |
 
 Ask in small batches and save answers as you go. Many people find this hard: they know what they
@@ -50,7 +50,7 @@ page for a pricing page, ads for an ad. Specific pages, not whole websites.
 - **They give a different kind** (a website as a reference for an ad): accept it for look and feel,
   and say you'll also find one example of the right kind.
 - **They have none:** don't skip this. Suggest five or six: two or three well-designed examples from
-  their own industry and three from neighbouring ones. For ads, search the Meta Ad Library
+  their own industry and three from neighboring ones. For ads, search the Meta Ad Library
   (https://www.facebook.com/ads/library), which shows any brand's live ads. Capture them, show
   them side by side, and ask them to pick one to three.
 
@@ -66,7 +66,7 @@ For each reference:
 ## Part 3. What they like
 
 For each reference, ask what they like, and **push for the specific part**. "Clean" or "modern"
-isn't enough: "Which part makes it feel clean? The space around the headline? Only two colours?
+isn't enough: "Which part makes it feel clean? The space around the headline? Only two colors?
 The one big photo?" If they struggle, show them the screenshot with two or three things you notice
 and ask which ones they mean. Pointing is easier than describing.
 
@@ -107,7 +107,7 @@ Turning wishes into checks:
 | "Look professional" | Can't fail it | "Three type sizes or fewer on the first screen; every section lines up to one grid" |
 | "Get more leads" | That's the business result, not the design | "The quote button starts no lower than 700px from the top at 390 wide, and repeats after the reviews" |
 | "Build trust" | No location, no evidence | "A real review or a client logo is visible before the first scroll on a phone" |
-| "Bold" | A feeling | "The headline is at least 2.5 times body size; one strong colour fills at least a third of the first screen" |
+| "Bold" | A feeling | "The headline is at least 2.5 times body size; one strong color fills at least a third of the first screen" |
 | "Easy to read" | No threshold | "Body text 17px or larger on a phone; lines no longer than 70 characters on desktop" |
 | "Stop the scroll" (an ad) | A hope | "One focal image or shape takes at least half the ad; the headline reads at feed size" |
 
@@ -140,7 +140,7 @@ Everything for a web page, for the page being designed first, plus:
 - **Readable in the feed:** the headline reads at phone feed size, about 390 wide. As a default,
   propose a headline of at least 80px and no text under 36px on a 1080-wide ad.
 - **The offer in about three seconds:** what it is and why now, from the image alone.
-- **Brand visible:** logo or unmistakable brand colour, and where it sits.
+- **Brand visible:** logo or unmistakable brand color, and where it sits.
 - **Not too much text:** text covers no more than about a quarter of the image (propose 25%).
 - **Safe zones** for 9:16: nothing important in the margins Meta covers (`ad-formats.json`).
 - **Contrast**, including text on photos.
@@ -159,7 +159,7 @@ a banner beside an article. Size and where it's seen decide what "readable" mean
 Before showing the draft, test every goal and mechanism: **could a critic give a clear pass or fail
 from a render, a count or a measurement, without asking anyone?** If not, rewrite it until it could,
 or drop it. When you rewrite something they said, show both: "You said 'premium'. I've written it as:
-'one serif typeface, at most two colours plus neutrals, no more than one image per section'."
+'one serif typeface, at most two colors plus neutrals, no more than one image per section'."
 
 ## Part 7. Sign-off
 

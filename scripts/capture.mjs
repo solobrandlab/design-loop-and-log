@@ -1,5 +1,5 @@
 // Capture a live page: screenshots at phone and desktop widths, its text and structure, and its
-// visual identity (fonts, colours, type sizes, buttons, corner radii, shadows, CSS variables).
+// visual identity (fonts, colors, type sizes, buttons, corner radii, shadows, CSS variables).
 // Use it on your own site to seed the design system, and on references to write the bar.
 //
 //   npm run capture -- https://example.com
@@ -94,7 +94,7 @@ try {
         const imgs = [...document.images].filter(vis);
         const logo = imgs.map(i => ({ src: i.currentSrc || i.src, alt: i.alt, y: Math.round(i.getBoundingClientRect().top + scrollY), h: Math.round(i.getBoundingClientRect().height) })).filter(i => i.y < 200).sort((a, b) => a.y - b.y)[0] || null;
         const fontLinks = [...document.querySelectorAll('link[href*="font"],link[rel=icon],link[rel="shortcut icon"],link[rel=apple-touch-icon]')].map(l => l.href);
-        return { fonts: top(fonts), typeStyles: top(styles, 20), typeSizes: top(sizes, 16), textColours: top(text), backgrounds: top(bg), borders: top(border, 8), radii: top(radii, 10), shadows: top(shadows, 6), buttons, cssVariables: vars, logo, fontAndIconLinks: fontLinks, ogImage: document.querySelector('meta[property="og:image"]')?.content || null, imageCount: imgs.length };
+        return { fonts: top(fonts), typeStyles: top(styles, 20), typeSizes: top(sizes, 16), textColors: top(text), backgrounds: top(bg), borders: top(border, 8), radii: top(radii, 10), shadows: top(shadows, 6), buttons, cssVariables: vars, logo, fontAndIconLinks: fontLinks, ogImage: document.querySelector('meta[property="og:image"]')?.content || null, imageCount: imgs.length };
       });
       brand.url = url; brand.capturedAt = new Date().toISOString().slice(0, 10); brand.width = width;
     }
@@ -127,15 +127,15 @@ Font files and icons linked: ${brand.fontAndIconLinks.length ? brand.fontAndIcon
 |---|---|
 ${rows(brand.typeStyles)}
 
-## Text colours
+## Text colors
 
-| Colour | Characters |
+| Color | Characters |
 |---|---|
-${rows(brand.textColours, toHex)}
+${rows(brand.textColors, toHex)}
 
-## Background colours (by area)
+## Background colors (by area)
 
-| Colour | Area weight |
+| Color | Area weight |
 |---|---|
 ${rows(brand.backgrounds, toHex)}
 
@@ -155,7 +155,7 @@ ${rows(brand.shadows)}
 
 ## Buttons
 
-| Text | Background | Text colour | Radius | Font | Height |
+| Text | Background | Text color | Radius | Font | Height |
 |---|---|---|---|---|---|
 ${brand.buttons.map(b => `| ${b.text.replace(/\|/g, '/')} | ${toHex(b.background)} | ${toHex(b.color)} | ${b.radius} | ${b.font}${b.transform !== 'none' ? ' ' + b.transform : ''} | ${b.height}px |`).join('\n')}
 

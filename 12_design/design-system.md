@@ -37,7 +37,7 @@ Sources, in order of authority. When two disagree, the higher one wins.
 3. [**Where the brand has no component**, one is designed from the tokens above and marked **New**
    in section 6.]
 4. [**References** in `../11_design_direction/swipe_file.md` inform layout only (section 16). No
-   colour, font or button style comes from them.]
+   color, font or button style comes from them.]
 
 A value that is in none of the sources is marked **Added**, with the reason, and listed here:
 [none yet].
@@ -45,7 +45,7 @@ A value that is in none of the sources is marked **Added**, with the reason, and
 Notes for the team that are not design rules (for example, "the live site's inner pages don't
 load the brand font"): [none].
 
-## 1. Colour
+## 1. Color
 
 | Token (`tokens.css`) | Value | From | Job |
 |---|---|---|---|
@@ -63,15 +63,15 @@ load the brand font"): [none].
 | `--ds-success` | | | Confirmations only |
 | `--ds-focus` | | | Focus ring |
 
-Not used, on purpose: [colours found in the capture that are left out, and why. Example: "the
+Not used, on purpose: [colors found in the capture that are left out, and why. Example: "the
 site's old green, used only in a retired banner".]
 
 Rules:
 
-- 1.1 Every colour on a page is a token above. Anything else is a defect.
-- 1.2 Each colour has one job (the Job column). [Accent] is used at most [two] times per screen.
-- 1.3 **Added colours, and why.** [Name each one, its contrast and who approved it.]
-- 1.4 [Colours that may never carry text, with their contrast. Example: "grey #8E8F80 is 3.0:1 on
+- 1.1 Every color on a page is a token above. Anything else is a defect.
+- 1.2 Each color has one job (the Job column). [Accent] is used at most [two] times per screen.
+- 1.3 **Added colors, and why.** [Name each one, its contrast and who approved it.]
+- 1.4 [Colors that may never carry text, with their contrast. Example: "gray #8E8F80 is 3.0:1 on
   the ground, so it draws borders only".]
 - 1.5 Dark bands: [how many per page, never adjacent, which sections].
 - 1.6 Section grounds in page order: [header bg, hero bg, …]. Two adjacent sections never share a ground.
@@ -161,7 +161,7 @@ and states: default, hover, focus, active, disabled, error. Built once in `compo
 - 6.3 Feature row: [tile, title, text; columns per width]
 - 6.4 Card: [image ratio, padding, radius, shadow]
 - 6.5 Steps: [numbering style, layout per width]
-- 6.6 Dark band: [ground, text colours, button]
+- 6.6 Dark band: [ground, text colors, button]
 - 6.7 Offer or pricing panel: [parts, the price style]
 - 6.8 Form: [field height, labels above, help text, error message with icon and words, checkbox]
 - 6.9 FAQ: [row style, indicator, one open at a time or not]
@@ -215,11 +215,11 @@ and states: default, hover, focus, active, disabled, error. Built once in `compo
 - 11.1 One family: [Lucide / Phosphor / the brand's own], stroke [1.75], [round] caps and joins. A
   second family or a mix of filled and outline is a defect.
 - 11.2 Sizes: [24px default, 18px in buttons, 16px inline].
-- 11.3 Colour: [accent on light, on-dark on dark]. Inline SVG with `stroke="currentColor"`.
+- 11.3 Color: [accent on light, on-dark on dark]. Inline SVG with `stroke="currentColor"`.
 
 ## 12. Motion
 
-- 12.1 Durations: [.15s for colour, .25s for movement], ease. Nothing else moves.
+- 12.1 Durations: [.15s for color, .25s for movement], ease. Nothing else moves.
 - 12.2 No content starts hidden and fades in on scroll: slow phones and screenshots miss it.
 - 12.3 `prefers-reduced-motion: reduce` turns every transition off.
 
@@ -268,13 +268,13 @@ text and for borders of controls). `npm run measure` flags failures; record the 
 
 - 15.1 Visible focus state on every interactive element (7.3).
 - 15.2 Tap targets: rule 3.3. Fields use 16px text.
-- 15.3 Fields have visible labels, `autocomplete` values, and errors in words, not colour alone.
+- 15.3 Fields have visible labels, `autocomplete` values, and errors in words, not color alone.
 - 15.4 Meaningful images have alt text; decorative ones have `alt=""`.
 
 ## 16. What came from the references (layout only)
 
 - **[Reference name]** (`../11_design_direction/screenshots/…`). Taken: [layout ideas]. Not taken:
-  [its colours, fonts, claims].
+  [its colors, fonts, claims].
 
 ## 17. For the Design Loop
 
@@ -297,7 +297,7 @@ Open:
 <!-- Filled in when the first ad is designed (playbooks/ads.md). Delete this section if ads aren't
      part of this project. -->
 
-Static image ads use the same colours and fonts as the pages, through `tokens.css`, with layouts
+Static image ads use the same colors and fonts as the pages, through `tokens.css`, with layouts
 from `ads.css`. Measured with `npm run measure -- <ad> --size 1080x1350`. Sizes and safe zones are
 in `../ad-formats.json` (last checked: [date]).
 
@@ -319,4 +319,4 @@ in `../ad-formats.json` (last checked: [date]).
 - 19.7 The button in the picture, if any, says the same as Meta's button chosen in `ad-copy.md`.
 - 19.8 Photos: [real only / generated allowed for (what)]. Never a posed stock person presented as a
   customer.
-- 19.9 Matches its landing page: same offer, same key words, same colours and type.
+- 19.9 Matches its landing page: same offer, same key words, same colors and type.

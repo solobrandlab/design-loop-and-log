@@ -26,7 +26,7 @@ loop (`playbooks/design-loop.md`, "When it runs").
 
 Many people using this kit have never used a terminal. Work so that does not matter:
 
-- Plain English. Name a thing by what it does ("the file that holds your colours"), then give its
+- Plain English. Name a thing by what it does ("the file that holds your colors"), then give its
   path. No unexplained jargon.
 - One step at a time. Ask at most three or four questions in one message, then stop and wait.
 - Do the technical work yourself: run the commands, create the files, read the output. Ask the
@@ -109,7 +109,7 @@ Run from this folder. On Windows, if PowerShell says running scripts is disabled
 - A page links `tokens.css` and `components.css`, puts `class="ds"` on `<body>`, and reuses
   components. An ad links those plus `ads.css`. A component that doesn't exist yet is built in
   `specimen.html` (or the ad template) first and given a rule in `design-system.md`. Never hard-code
-  a colour, size or radius.
+  a color, size or radius.
 - Words come from the copy source in `02_brief.md`. Never invent proof (numbers, reviews, ratings,
   logos, quotes, client names). Unknowns become `[needs …]`.
 - **Checks, every time, before showing anything:** `npm run render`, `npm run measure` (at 390 and

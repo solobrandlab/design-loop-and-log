@@ -30,7 +30,7 @@ async function explain(res) {
   try { msg = JSON.parse(body).error?.message || body; } catch {}
   if (res.status === 401) return 'OpenAI did not accept the key. Check that the whole key is pasted into .env after OPENAI_API_KEY= with no spaces.';
   if (res.status === 429 || /quota|billing/i.test(msg)) return `OpenAI says: ${msg}\n  Usually this means the API account has no credit. Add a payment method at https://platform.openai.com/settings/organization/billing`;
-  if (res.status === 403 && /verif/i.test(msg)) return `OpenAI says: ${msg}\n  Some image models need the organisation to be verified: https://platform.openai.com/settings/organization/general`;
+  if (res.status === 403 && /verif/i.test(msg)) return `OpenAI says: ${msg}\n  Some image models need the organization to be verified: https://platform.openai.com/settings/organization/general`;
   if (/model/i.test(msg)) return `OpenAI says: ${msg}\n  Run: npm run image -- --list-models   and put one of those names in .env as IMAGE_MODEL=`;
   return `OpenAI error ${res.status}: ${msg}`;
 }

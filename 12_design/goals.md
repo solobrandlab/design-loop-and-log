@@ -40,7 +40,7 @@ assistant, then approved).
 | G2 | [Example: a real review is visible before the first scroll on a phone] | look | [their words: "build trust"] |
 | G3 | | | |
 
-## Behaviours
+## Behaviors
 
 - [Sticky bars, menus, carousels, form steps: what they do and what triggers them. "None" for an ad.]
 

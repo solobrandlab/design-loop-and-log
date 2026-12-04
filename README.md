@@ -8,7 +8,7 @@ A starting point for designing web pages and static ads with an AI assistant.
 
 This is a variation on [Matt Shumer's Gauntlet Loop](https://somethingbig.ai/gauntlet-loop).
 
-By Ben Young at [Solo Brand Lab](https://solobrandlab.com/), a newsletter for solo founders and small teams. Free under the MIT licence.
+By Ben Young at [Solo Brand Lab](https://solobrandlab.com/), a newsletter for solo founders and small teams. Free under the MIT license.
 
 ## How to start
 
@@ -37,7 +37,7 @@ Optional: an OpenAI API account for image generation (`playbooks/images.md`).
 
 The assistant runs the commands for you. They work the same on Mac and Windows: `npm run setup`, `doctor`, `capture`, `render`, `measure`, `serve`, and optional `image`.
 
-## Licence and credits
+## License and credits
 
 MIT, copyright Ben Young, 2026. Full terms in `LICENSE.md`. The Design Loop is based on Matt Shumer's Gauntlet Loop; see `CREDITS.md`.
 

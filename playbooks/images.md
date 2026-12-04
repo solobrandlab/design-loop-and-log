@@ -9,7 +9,7 @@ person through it only if they say yes.
 Say this in your own words, briefly:
 
 1. **No image generation.** Use their real photos (best for anything that ships), free stock photos,
-   or the grey placeholders already in the design. Costs nothing.
+   or the gray placeholders already in the design. Costs nothing.
 2. **Make images by hand in the ChatGPT or Gemini app** (or any image tool they already pay for),
    download them, and put them in `11_design_direction/generated_images/`. No setup. You can use
    them in designs from there.
@@ -31,7 +31,7 @@ from a ChatGPT subscription: ChatGPT Plus does not include API use, and API use 
 method and buy a small amount of credit, $5 to $10 is plenty to start. Then, under Limits, set a
 monthly budget you're comfortable with, so it can never surprise you."
 
-**3. Verification, if asked.** Some newer image models need the organisation to be verified (a
+**3. Verification, if asked.** Some newer image models need the organization to be verified (a
 quick ID check) under Settings, then General. If a test later says the model needs verification,
 send them there.
 
@@ -68,7 +68,7 @@ in front of every prompt. Draft it from the design system and show it to them. I
 
 - Photograph or illustration, and for which brand.
 - The light (direction, softness, time of day).
-- Four to six colours from `12_design/design-system.md`, in words.
+- Four to six colors from `12_design/design-system.md`, in words.
 - The mood in three words.
 - Lens and finish (shallow depth of field, matte, fine grain).
 - The hard nos: no text, no logos, no faces of real people, nothing that looks like a real customer.
