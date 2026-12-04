@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Ad template, 9:16 Story and Reel (1080 x 1920)</title>
+<!-- Copy to 12_design/ads/<campaign>/v1/9x16.html. The picture can fill the whole screen, but words,
+     logo and buttons stay inside the safe area (ad--story keeps them there).
+     Render: npm run render -- <this file> --size 1080x1920 --feed   (the preview shades Meta's margins) -->
+<link rel="stylesheet" href="../tokens.css">
+<link rel="stylesheet" href="../components.css">
+<link rel="stylesheet" href="../ads.css">
+</head>
+<body class="ds ad ad--overlay ad--story" style="--ad-w:1080px;--ad-h:1920px">
+  <div class="ad-media">
+    <div class="ad-placeholder">Photo</div>
+  </div>
+  <div class="ad-text">
+    <span class="ad-logo">Brand</span>
+    <span class="ad-offer">The offer</span>
+    <h1 class="ad-headline">One message, big enough to read</h1>
+    <p class="ad-sub">What you get and why now.</p>
+  </div>
+</body>
+</html>

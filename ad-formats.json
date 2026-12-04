@@ -1,0 +1,45 @@
+{
+  "lastChecked": "2026-11-06",
+  "source": "Meta Ads Guide (https://www.facebook.com/business/ads-guide) and published 2026 summaries of it. Sizes rarely change; safe zones change more often. Check again if this date is over six months old.",
+  "meta": {
+    "feed": {
+      "ratio": "4:5",
+      "size": "1080x1350",
+      "use": "Facebook and Instagram feeds. Design this one first."
+    },
+    "square": {
+      "ratio": "1:1",
+      "size": "1080x1080",
+      "use": "Carousel cards, Marketplace and most other placements. A safe all-rounder."
+    },
+    "vertical": {
+      "ratio": "9:16",
+      "size": "1080x1920",
+      "use": "Stories and Reels.",
+      "safeZone": {
+        "topPct": 14,
+        "bottomPct": 35,
+        "sidesPct": 6,
+        "note": "Meta's own buttons and captions cover these margins. Keep text, logos and anything important out of them. Guides disagree on the exact figures (these are the cautious ones); the Ads Manager preview shows the current margins."
+      }
+    },
+    "landscape": {
+      "ratio": "1.91:1",
+      "size": "1200x628",
+      "use": "Link ads. Also reusable on Google Display and LinkedIn."
+    }
+  },
+  "textFields": {
+    "primaryText": "The main text above the image. About the first 125 characters show before 'See more', so the hook goes first.",
+    "headline": "Below the image, beside the button. About 40 characters show.",
+    "description": "Often hidden. Don't rely on it.",
+    "button": "Chosen from Meta's list (Learn more, Sign up, Book now, Shop now, Get quote, Contact us and others). It is part of Meta's layout, not the image."
+  },
+  "files": "PNG or JPG. Export at exactly the sizes above.",
+  "defaults": {
+    "headlineMinPx": 80,
+    "textMinPx": 36,
+    "textCoverMaxPct": 25,
+    "note": "Starting points for a 1080-wide ad, proposed in the goal session. Text under 36px shows at about 13px in a phone feed."
+  }
+}

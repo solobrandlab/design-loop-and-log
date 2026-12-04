@@ -1,0 +1,15 @@
+# Secrets. Never commit these.
+.env
+.env.*
+!.env.example
+
+# Installed by npm run setup
+node_modules/
+
+# System files
+.DS_Store
+Thumbs.db
+
+# Full-page captures get large. The JSON and markdown summaries are kept; the images are not.
+11_design_direction/captures/**/*.png
+11_design_direction/captures/**/*.jpg

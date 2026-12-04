@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Ad template, 4:5 feed (1080 x 1350)</title>
+<!-- Copy this file to 12_design/ads/<campaign>/v1/4x5.html, then change the ../ paths to match.
+     Render: npm run render -- <this file> --size 1080x1350 --feed
+     Measure: npm run measure -- <this file> --size 1080x1350
+     Layouts: ad--split (picture above words), ad--overlay (words on the picture), ad--type (no picture). -->
+<link rel="stylesheet" href="../tokens.css">
+<link rel="stylesheet" href="../components.css">
+<link rel="stylesheet" href="../ads.css">
+</head>
+<body class="ds ad ad--split" style="--ad-w:1080px;--ad-h:1350px">
+  <div class="ad-media">
+    <!-- <img src="../assets/photo.jpg" alt=""> -->
+    <div class="ad-placeholder">Photo</div>
+  </div>
+  <div class="ad-text">
+    <span class="ad-offer">The offer</span>
+    <h1 class="ad-headline">One message, big enough to read in the feed</h1>
+    <p class="ad-sub">A short line that says what you get and why now.</p>
+    <div class="ad-row">
+      <span class="ad-logo">Brand</span>
+      <span class="ad-cta">Learn more</span>
+    </div>
+  </div>
+</body>
+</html>

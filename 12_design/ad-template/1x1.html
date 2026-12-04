@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Ad template, 1:1 square (1080 x 1080)</title>
+<!-- Copy to 12_design/ads/<campaign>/v1/1x1.html. Rearranged from the 4:5, not cropped: the square
+     is shorter, so the picture and words sit side by side.
+     Render: npm run render -- <this file> --size 1080x1080 --feed -->
+<link rel="stylesheet" href="../tokens.css">
+<link rel="stylesheet" href="../components.css">
+<link rel="stylesheet" href="../ads.css">
+<style>
+  .ad--square{flex-direction:row}
+  .ad--square .ad-media{flex:0 0 46%}
+  .ad--square .ad-text{flex:1;justify-content:center;padding:64px 56px}
+  .ad--square .ad-headline{font-size:84px}
+  .ad--square .ad-row{flex-direction:column;align-items:flex-start}
+</style>
+</head>
+<body class="ds ad ad--square" style="--ad-w:1080px;--ad-h:1080px">
+  <div class="ad-media">
+    <div class="ad-placeholder">Photo</div>
+  </div>
+  <div class="ad-text">
+    <span class="ad-offer">The offer</span>
+    <h1 class="ad-headline">One message, big enough to read</h1>
+    <p class="ad-sub">What you get and why now.</p>
+    <div class="ad-row">
+      <span class="ad-cta">Learn more</span>
+      <span class="ad-logo">Brand</span>
+    </div>
+  </div>
+</body>
+</html>

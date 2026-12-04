@@ -1,0 +1,262 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Specimen: every token and component</title>
+<meta name="description" content="The design system's specimen page: each token and component built once.">
+<link rel="stylesheet" href="tokens.css">
+<link rel="stylesheet" href="components.css">
+<style>
+  /* Specimen scaffolding only. Never ships. Hidden with ?clean=1; ignored by npm run measure. */
+  [data-spec]{font:500 12px/1.5 ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;color:#6b5b00;letter-spacing:0;text-transform:none}
+  .spec-bar{background:#fff7cc;border-bottom:1px solid #e9d97a;padding:10px 20px}
+  .spec-note{display:block;max-width:var(--ds-wide);margin:0 auto;padding:10px var(--ds-gutter) 0}
+  .spec-sec{padding-block:48px;border-top:1px dashed #e9d97a}
+  .spec-sec h2{font:600 14px/1.4 ui-monospace,Menlo,Consolas,monospace;color:#6b5b00;margin:0 0 20px}
+  .swatches{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:12px}
+  .swatch{border:1px solid #0001;border-radius:10px;overflow:hidden;background:#fff}
+  .swatch i{display:block;height:56px}
+  .swatch div{padding:8px 10px}
+  .scale>div{display:grid;grid-template-columns:160px 1fr;gap:16px;align-items:baseline;padding-block:10px;border-bottom:1px dashed #e9d97a}
+  html.clean [data-spec]{display:none!important}
+</style>
+<script>if (/[?&]clean=1/.test(location.search)) document.documentElement.classList.add('clean');</script>
+</head>
+<body class="ds">
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="i-check" viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5"/></symbol>
+  <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></symbol>
+  <symbol id="i-plus" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></symbol>
+  <symbol id="i-menu" viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16"/></symbol>
+  <symbol id="i-ruler" viewBox="0 0 24 24"><rect x="3" y="8" width="18" height="8" rx="1.5"/><path d="M7 8v3M11 8v4M15 8v3"/></symbol>
+  <symbol id="i-eye" viewBox="0 0 24 24"><path d="M2 12s3.6-7 10-7 10 7 10 7-3.6 7-10 7S2 12 2 12z"/><circle cx="12" cy="12" r="3"/></symbol>
+  <symbol id="i-layers" viewBox="0 0 24 24"><path d="M12 3l9 5-9 5-9-5 9-5z"/><path d="M3 13l9 5 9-5"/></symbol>
+  <symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></symbol>
+  <symbol id="i-alert" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7.5v5.5M12 16.5v.01"/></symbol>
+</svg>
+
+<div class="spec-bar" data-spec>SPECIMEN. Every token (tokens.css) and component (components.css) built once, with section numbers from design-system.md. Add <b>?clean=1</b> to the address to hide these notes. Renders and measurements use the clean view.</div>
+
+<!-- 6.1 Header -->
+<header class="site-head">
+  <div class="wrap">
+    <a class="logo" href="#">Brand</a>
+    <nav class="nav" aria-label="Main">
+      <a href="#features">Features</a><a href="#steps">How it works</a><a href="#faq">Questions</a>
+      <a class="btn sm" href="#contact">Get in touch</a>
+    </nav>
+    <button class="menu-btn" type="button" aria-label="Open menu"><svg class="icon"><use href="#i-menu"/></svg></button>
+  </div>
+</header>
+
+<!-- 6.2 Hero -->
+<span class="spec-note" data-spec>6.2 Hero: label, h1 with one highlighted word, lead, primary and secondary button (7.1, 7.2), checklist (6.0)</span>
+<section class="hero">
+  <div class="wrap hero-grid">
+    <div>
+      <span class="label">Your brand · Sample page</span>
+      <h1>Every part of your site, <span class="hl">built once</span> and checked</h1>
+      <p class="lead">This page shows each token and component in the design system. Setup rewrites it in your brand, so you can judge the look before any page is designed.</p>
+      <div class="btn-row">
+        <a class="btn" href="#contact">Start setup <svg class="icon"><use href="#i-arrow"/></svg></a>
+        <a class="btn secondary" href="#features">See the rules</a>
+      </div>
+      <ul class="checks">
+        <li>Colours, type and spacing taken from your own site</li>
+        <li>Every rule numbered, so a reviewer can cite it</li>
+        <li>Phone and desktop renders after each change</li>
+      </ul>
+    </div>
+    <div class="media" role="img" aria-label="Image placeholder, 4:3"><span class="small">Image, 4:3</span></div>
+  </div>
+</section>
+
+<!-- Spec only: colour -->
+<section class="spec-sec" data-spec>
+  <div class="wrap">
+    <h2>1. Colour tokens (values read live from tokens.css)</h2>
+    <div class="swatches" id="swatches"></div>
+  </div>
+</section>
+
+<!-- Spec only: type -->
+<section class="spec-sec" data-spec>
+  <div class="wrap scale">
+    <h2>2. Type scale</h2>
+    <div><span>--ds-h1</span><span style="font:var(--ds-weight-head) var(--ds-h1)/var(--ds-lh-head) var(--ds-font-display);letter-spacing:var(--ds-track-head);color:var(--ds-ink)">Heading one</span></div>
+    <div><span>--ds-h2</span><span style="font:var(--ds-weight-head) var(--ds-h2)/var(--ds-lh-head) var(--ds-font-display);letter-spacing:var(--ds-track-head);color:var(--ds-ink)">Heading two</span></div>
+    <div><span>--ds-h3</span><span style="font:var(--ds-weight-head) var(--ds-h3)/1.3 var(--ds-font-display);color:var(--ds-ink)">Heading three</span></div>
+    <div><span>--ds-lead</span><span style="font-size:var(--ds-lead)">Lead paragraph under a main heading.</span></div>
+    <div><span>--ds-body-size</span><span>Body text for paragraphs and lists.</span></div>
+    <div><span>--ds-small</span><span style="font-size:var(--ds-small)">Small text for captions and labels on fields.</span></div>
+    <div><span>--ds-fine</span><span style="font-size:var(--ds-fine);color:var(--ds-muted)">Fine print, legal lines.</span></div>
+    <div><span>--ds-label</span><span style="font-size:var(--ds-label);font-weight:600;letter-spacing:var(--ds-track-label);text-transform:uppercase;color:var(--ds-ink)">Eyebrow label</span></div>
+    <div><span>--ds-price</span><span style="font:var(--ds-weight-head) var(--ds-price)/1 var(--ds-font-display);color:var(--ds-ink)">$49</span></div>
+  </div>
+</section>
+
+<!-- 7 Buttons -->
+<section class="spec-sec" data-spec>
+  <div class="wrap">
+    <h2>7. Buttons and states (hover them; tab to see focus)</h2>
+    <div class="btn-row" style="margin-bottom:16px">
+      <a class="btn" href="#">7.1 Primary</a>
+      <a class="btn secondary" href="#">7.2 Secondary</a>
+      <a class="btn sm" href="#">7.4 Small</a>
+      <button class="btn" disabled>7.3 Disabled</button>
+      <a class="text-link" href="#">7.5 Text link <svg class="icon"><use href="#i-arrow"/></svg></a>
+    </div>
+    <div class="band" style="padding:24px;border-radius:16px"><a class="btn on-dark" href="#">7.2a On dark</a></div>
+    <p style="margin-top:16px"><span class="chip">6.0.1 Chip</span> <span class="tag">6.0.2 Tag</span></p>
+  </div>
+</section>
+
+<!-- 6.3 Feature row -->
+<span class="spec-note" data-spec>6.3 Feature row: icon tile (6.0.3), h3, one or two lines. Ground bg-2.</span>
+<section class="sec alt" id="features">
+  <div class="wrap">
+    <div class="intro">
+      <span class="label">What it covers</span>
+      <h2>Three things every page needs</h2>
+    </div>
+    <div class="features">
+      <div class="feature"><span class="tile"><svg class="icon"><use href="#i-ruler"/></svg></span><h3>Measured, not guessed</h3><p>Sizes and spacing are read from the rendered page, at phone and desktop widths.</p></div>
+      <div class="feature"><span class="tile"><svg class="icon"><use href="#i-eye"/></svg></span><h3>Reviewed by fresh eyes</h3><p>Three critics judge each piece: one for the brief, one for the rules, one for the craft.</p></div>
+      <div class="feature"><span class="tile"><svg class="icon"><use href="#i-layers"/></svg></span><h3>Reused, not redrawn</h3><p>Components live in one file, so every new page starts from the same parts.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- 6.4 Cards -->
+<span class="spec-note" data-spec>6.4 Card: 16:10 image, tag, h3, one line, text link. Three across from 768.</span>
+<section class="sec">
+  <div class="wrap">
+    <div class="intro"><span class="label">Cards</span><h2>One idea per card</h2></div>
+    <div class="cards">
+      <article class="card"><div class="media" role="img" aria-label="Image placeholder, 16:10"><span class="small">Image, 16:10</span></div><div class="card-body"><span class="tag" style="align-self:start">Guide</span><h3>Write a brief the critics can use</h3><p>Ranked priorities and one measure of success.</p><a class="text-link" href="#">Read the guide <svg class="icon"><use href="#i-arrow"/></svg></a></div></article>
+      <article class="card"><div class="media" role="img" aria-label="Image placeholder, 16:10"><span class="small">Image, 16:10</span></div><div class="card-body"><span class="tag" style="align-self:start">Template</span><h3>Fill in the design system</h3><p>Numbered rules, each with a source.</p><a class="text-link" href="#">Open the template <svg class="icon"><use href="#i-arrow"/></svg></a></div></article>
+      <article class="card"><div class="media" role="img" aria-label="Image placeholder, 16:10"><span class="small">Image, 16:10</span></div><div class="card-body"><span class="tag" style="align-self:start">Example</span><h3>Turn references into a bar</h3><p>Mechanisms you can check by looking.</p><a class="text-link" href="#">See an example <svg class="icon"><use href="#i-arrow"/></svg></a></div></article>
+    </div>
+  </div>
+</section>
+
+<!-- 6.5 Steps -->
+<span class="spec-note" data-spec>6.5 Steps: numbered discs drawn by a CSS counter. Stacked on phones, three across from 980.</span>
+<section class="sec alt" id="steps">
+  <div class="wrap">
+    <div class="intro"><span class="label">How it works</span><h2>How a page gets made</h2></div>
+    <ol class="steps">
+      <li class="step"><div><h3>Describe it</h3><p>Say what the page is for, who it serves and what they should do next.</p></div></li>
+      <li class="step"><div><h3>Build and render</h3><p>A first version is built and rendered at phone and desktop sizes.</p></div></li>
+      <li class="step"><div><h3>Critique and repeat</h3><p>Three critics review it. Anything that fails goes back with one named gap.</p></div></li>
+    </ol>
+  </div>
+</section>
+
+<!-- 6.6 Dark band -->
+<span class="spec-note" data-spec>6.6 Dark band: ground --ds-dark, highlight becomes an underline, on-dark button (7.2a). At most two per page, never adjacent (1.5).</span>
+<section class="sec band">
+  <div class="wrap">
+    <div class="intro">
+      <span class="label">Why it works</span>
+      <h2>Rules you can <span class="hl">check</span></h2>
+      <p>"Generous whitespace" can't be checked. "Sections are 56px apart on a phone" can.</p>
+    </div>
+    <div class="points">
+      <div class="point"><svg class="icon"><use href="#i-check"/></svg><div><strong>One source per value</strong><p>Every colour and size says where it came from.</p></div></div>
+      <div class="point"><svg class="icon"><use href="#i-ruler"/></svg><div><strong>Numbers, not adjectives</strong><p>Each rule can be measured on the rendered page.</p></div></div>
+      <div class="point"><svg class="icon"><use href="#i-clock"/></svg><div><strong>Quicker reviews</strong><p>Feedback names a rule number, so the fix is clear.</p></div></div>
+    </div>
+    <div style="text-align:center;margin-top:var(--ds-s7)"><a class="btn on-dark" href="#contact">See the rules</a></div>
+  </div>
+</section>
+
+<!-- 6.7 Offer panel + 6.8 Form -->
+<span class="spec-note" data-spec>6.7 Offer panel (float shadow, the one panel per page that uses --ds-sh-3) and 6.8 Form card: states default, focus, error, disabled.</span>
+<section class="sec" id="contact">
+  <div class="wrap" style="display:grid;gap:var(--ds-s7);grid-template-columns:repeat(auto-fit,minmax(min(100%,400px),1fr));align-items:start">
+    <div class="offer">
+      <span class="label">Offer panel</span>
+      <h3>Starter</h3>
+      <p style="margin-top:var(--ds-s4)"><span class="price">$49</span> <span class="muted">a month</span></p>
+      <ul class="checks"><li>Your design system, set up</li><li>Sample page in your brand</li><li>Phone and desktop renders</li></ul>
+      <a class="btn full" href="#">Choose Starter</a>
+      <p class="fine" style="margin-top:var(--ds-s3);text-align:center">Example price. Replace with yours.</p>
+    </div>
+    <form class="form-card form" onsubmit="return false">
+      <h3>Get in touch</h3>
+      <div class="field"><label for="f-name">Full name</label><input class="input is-focus" id="f-name" autocomplete="name" value="Sam Rivera"></div>
+      <div class="field has-error"><label for="f-email">Email</label><input class="input" id="f-email" type="email" autocomplete="email" value="sam@" aria-describedby="f-email-err" aria-invalid="true"><span class="field-error" id="f-email-err"><svg class="icon"><use href="#i-alert"/></svg>Enter an email like name@example.com</span></div>
+      <div class="field"><label for="f-topic">Topic</label><select class="input" id="f-topic"><option>A new website</option><option>A landing page</option><option>Something else</option></select></div>
+      <div class="field"><label for="f-msg">Message</label><textarea class="input" id="f-msg" placeholder="What are you working on?"></textarea><span class="field-help">Two or three lines is plenty.</span></div>
+      <div class="field"><label for="f-co">Company (disabled example)</label><input class="input" id="f-co" disabled value="Not editable"></div>
+      <label class="check"><input type="checkbox" checked> Send me the occasional update</label>
+      <button class="btn full" type="submit">Send message</button>
+      <p class="fine">Your reply time and privacy line go here.</p>
+    </form>
+  </div>
+</section>
+
+<!-- 6.10 Quote -->
+<span class="spec-note" data-spec>6.10 Quote: real customer words only, exactly as they said them. Never invent one.</span>
+<section class="sec alt">
+  <div class="wrap">
+    <figure class="quote">
+      <blockquote>“A real customer's words go here, exactly as they said them.”</blockquote>
+      <figcaption>Name, role, company</figcaption>
+    </figure>
+  </div>
+</section>
+
+<!-- 6.9 FAQ -->
+<span class="spec-note" data-spec>6.9 FAQ: native details/summary, one open at a time, plus turns into a cross.</span>
+<section class="sec" id="faq">
+  <div class="wrap faq-grid">
+    <div class="intro"><span class="label">Questions</span><h2>Answers, one open at a time</h2></div>
+    <div class="faq">
+      <details open><summary>What is this page?<svg class="icon"><use href="#i-plus"/></svg></summary><p>The specimen. It shows every token and component once, so the look can be judged before pages are designed.</p></details>
+      <details><summary>Where do the values come from?<svg class="icon"><use href="#i-plus"/></svg></summary><p>From your own site, brand guide or Figma file. Anything invented is marked Added, with the reason.</p></details>
+      <details><summary>How do I hide the yellow notes?<svg class="icon"><use href="#i-plus"/></svg></summary><p>Add ?clean=1 to the address. Renders and measurements use the clean view.</p></details>
+      <details><summary>Can I add components?<svg class="icon"><use href="#i-plus"/></svg></summary><p>Yes. Build them here first, add a rule to section 6 of the design system, then use them in pages.</p></details>
+    </div>
+  </div>
+</section>
+
+<!-- 6.11 Final call -->
+<span class="spec-note" data-spec>6.11 Final call: dark band 2, centred, one button.</span>
+<section class="sec band final">
+  <div class="wrap">
+    <h2>Ready to make it <span class="hl">yours</span>?</h2>
+    <p>Setup asks a few questions, reads your brand and rewrites this page in it.</p>
+    <a class="btn on-dark" href="#contact">Start setup</a>
+  </div>
+</section>
+
+<!-- 6.12 Footer -->
+<footer class="site-foot">
+  <div class="wrap">
+    <div><a class="logo" href="#">Brand</a><p class="fine" style="margin-top:8px">© Your company. Registered details go here.</p></div>
+    <nav class="foot-links" aria-label="Footer"><a href="#">Privacy</a><a href="#">Terms</a><a href="#contact">Contact</a></nav>
+  </div>
+</footer>
+
+<!-- 6.13 Sticky bar, phones only -->
+<div class="sticky"><div><strong>Sample page</strong><span>Your offer in one line</span></div><a class="btn sm on-dark" href="#contact">Start</a></div>
+
+<script>
+  // Spec only: colour swatches from the live tokens.
+  const names = ['bg','bg-2','surface','ink','body','muted','line','line-soft','primary','on-primary','accent','accent-soft','dark','on-dark','on-dark-body','error','error-bg','success','focus'];
+  const cs = getComputedStyle(document.documentElement);
+  document.getElementById('swatches').innerHTML = names.map(n => {
+    const v = cs.getPropertyValue('--ds-' + n).trim();
+    return `<div class="swatch"><i style="background:var(--ds-${n})"></i><div>--ds-${n}<br>${v}</div></div>`;
+  }).join('');
+  // 6.9: one question open at a time.
+  document.querySelectorAll('.faq details').forEach(d => d.addEventListener('toggle', () => {
+    if (d.open) document.querySelectorAll('.faq details').forEach(o => { if (o !== d) o.open = false; });
+  }));
+</script>
+</body>
+</html>

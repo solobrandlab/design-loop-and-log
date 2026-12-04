@@ -1,0 +1,96 @@
+/* ============================================================
+   Design tokens. The values every page and component uses.
+   Rules that refer to these by number live in design-system.md.
+
+   These are the kit's neutral starting values. Setup replaces them with
+   your brand's (playbooks/setup.md, step 8). After that, every value here
+   either comes from a named source (your site, brand guide, Figma) or is
+   marked ADDED with the reason, and design-system.md section 1 to 5 says which.
+
+   Prefix --ds- keeps these from colliding with a website builder's own
+   variables (Webflow, WordPress themes, Shopify, GoHighLevel all define their
+   own). Never hard-code a colour, size or radius in a page: use a token.
+   ============================================================ */
+
+/* Fonts: none loaded by default (system fonts). Setup adds your brand's here, e.g.
+   @import url("https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap"); */
+
+:root{
+  /* ---------- 1. Colour ---------- */
+  --ds-bg:#FAFAF8;            /* page ground */
+  --ds-bg-2:#F0F0EB;          /* alternate sections, insets */
+  --ds-surface:#FFFFFF;       /* cards, form fields, panels */
+  --ds-ink:#17181A;           /* headings, strong text, primary button, dark bands */
+  --ds-body:#3F4146;          /* paragraphs */
+  --ds-muted:#5F6269;         /* captions, secondary text (passes 4.5:1 on bg and bg-2) */
+  --ds-line:rgba(23,24,26,.16);      /* borders on tiles, fields */
+  --ds-line-soft:rgba(23,24,26,.08); /* card borders, hairlines */
+
+  --ds-primary:#17181A;       /* primary button ground */
+  --ds-on-primary:#FFFFFF;    /* text on the primary button */
+  --ds-primary-hover:#000000;
+  --ds-accent:#2F52D9;        /* links, icons, one highlight per screen */
+  --ds-accent-soft:#E7ECFB;   /* highlight boxes, icon discs, selected rows */
+
+  --ds-dark:#17181A;                      /* dark band ground */
+  --ds-on-dark:#F6F6F2;                   /* headings on dark */
+  --ds-on-dark-body:rgba(246,246,242,.80);/* body on dark */
+  --ds-on-dark-line:rgba(246,246,242,.18);/* hairlines on dark */
+
+  --ds-error:#B3261E;         /* form errors only */
+  --ds-error-bg:#FBEAE8;
+  --ds-success:#1E7A4C;       /* confirmations only */
+  --ds-focus:#2F52D9;         /* focus ring */
+
+  /* ---------- 2. Type ---------- */
+  --ds-font-display:ui-sans-serif,system-ui,-apple-system,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;
+  --ds-font-body:ui-sans-serif,system-ui,-apple-system,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;
+  --ds-h1:clamp(2.25rem,1.6rem + 3.2vw,4rem);     /* about 38px at 390 wide, 64px at 1440 */
+  --ds-h2:clamp(1.75rem,1.3rem + 2vw,3rem);       /* about 29px at 390, 48px at 1440 */
+  --ds-h3:1.25rem;                                /* 20px */
+  --ds-lead:1.125rem;                             /* 18px */
+  --ds-body-size:1rem;                            /* 16px */
+  --ds-small:.875rem;                             /* 14px */
+  --ds-fine:.75rem;                               /* 12px */
+  --ds-label:.75rem;                              /* 12px, 600, uppercase, .12em */
+  --ds-price:2.5rem;                              /* 40px */
+  --ds-weight-head:650;
+  --ds-weight-strong:600;
+  --ds-lh:1.6;
+  --ds-lh-head:1.1;
+  --ds-track-head:-.02em;
+  --ds-track-label:.12em;
+
+  /* ---------- 3. Spacing (4px base) ---------- */
+  --ds-s1:4px;  --ds-s2:8px;  --ds-s3:12px; --ds-s4:16px; --ds-s5:24px;
+  --ds-s6:32px; --ds-s7:48px; --ds-s8:64px; --ds-s9:96px; --ds-s10:128px;
+  --ds-sec:clamp(56px,8vw,120px);   /* section padding, top and bottom */
+  --ds-gutter:20px;                 /* side padding on phones; 32px from 768 */
+  --ds-wide:1200px;                 /* max content width */
+  --ds-measure:65ch;                /* max line length for running text */
+
+  /* ---------- 4. Shape and depth ---------- */
+  --ds-r-sm:6px;      /* tags, checkboxes, highlight box */
+  --ds-r-field:10px;  /* fields, small tiles */
+  --ds-r-card:16px;   /* cards, images */
+  --ds-r-panel:24px;  /* large panels, form card */
+  --ds-r-pill:999px;  /* buttons, chips */
+  --ds-sh-1:0 1px 2px rgba(23,24,26,.06),0 1px 1px rgba(23,24,26,.04);  /* buttons, chips */
+  --ds-sh-2:0 12px 32px -16px rgba(23,24,26,.25);                       /* cards */
+  --ds-sh-3:0 30px 70px -30px rgba(23,24,26,.40);                       /* the one floating panel */
+
+  /* ---------- 5. Controls ---------- */
+  --ds-btn-h:52px;
+  --ds-btn-h-sm:44px;
+  --ds-field-h:48px;
+
+  /* ---------- 6. Motion ---------- */
+  --ds-t-fast:.15s ease;
+  --ds-t:.25s ease;
+}
+@media (min-width:768px){
+  :root{ --ds-gutter:32px; }
+}
+@media (prefers-reduced-motion:reduce){
+  :root{ --ds-t-fast:0s; --ds-t:0s; }
+}
