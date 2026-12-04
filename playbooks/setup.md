@@ -29,7 +29,7 @@ Send one short message that covers:
 4. What happens after setup: their first real piece gets built and then improved by the Design
    Loop, so they see the whole method work once. After that, the loop is their choice.
 5. What is optional, so they know now and can decide later in step 10:
-   - **How to get images** for mockups: placeholders and real photos, images they make in ChatGPT
+   - **How to get images** for mockups: their own photos, images they make in ChatGPT
      or Gemini from prompts you write, or (for the best results) a connected OpenAI API account at a
      few cents per image. They choose in step 10.
    - **Testing on a real phone.**

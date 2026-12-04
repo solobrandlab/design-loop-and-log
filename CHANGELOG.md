@@ -3,6 +3,12 @@
 What changed in each version of the kit. Newest first. To update a project, see
 `playbooks/new-project.md`, "Updating the kit".
 
+## 0.4.1 (2026-12-04)
+
+- The first image choice is now "Your own photos": drag them into `12_design/assets/` (or drop them
+  into the chat), with gray placeholders holding the space until they're ready. The assistant says
+  where to put them the first time it needs one.
+
 ## 0.4.0 (2026-12-04)
 
 Images without an API, and setup that works on work computers.

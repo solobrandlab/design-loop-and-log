@@ -78,9 +78,9 @@ critics at work.
 - Node.js (free). The assistant checks for it and walks you through installing it if needed.
 - On a work computer, your company may block some installs or downloads. The assistant will tell
   you what's blocked and what to try, including what to ask your IT team.
-- Images are up to you: placeholders and your own photos, images you make in ChatGPT or Gemini
-  from prompts the assistant writes, or (optional) an OpenAI API account so it makes them itself,
-  at a few cents per image. Setup asks.
+- Images are up to you: your own photos (you drag them into the project folder), images you make
+  in ChatGPT or Gemini from prompts the assistant writes, or (optional) an OpenAI API account so it
+  makes them itself, at a few cents per image. Setup asks.
 
 ## After setup
 

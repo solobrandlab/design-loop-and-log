@@ -9,8 +9,10 @@ every time a design needs an image.
 
 Ask in plain words, briefly, and recommend 2 to most people:
 
-1. **Placeholders and real photos.** Gray placeholders until they send real photos (best for
-   anything that ships) or pick free stock photos. Costs nothing.
+1. **Your own photos.** Photos they already have (product shots, their shop or team, images from
+   their current site) or free stock photos. They drag the files into the `12_design/assets/`
+   folder. Gray placeholders hold the space until a photo is ready. Costs nothing, and real photos
+   are best for anything that ships.
 2. **I write the prompt, you make the image in ChatGPT or Gemini** (or any image app they already
    use). Free with a subscription they probably have. No setup. You write a complete prompt in
    their brand's style and the file name to save it as; they paste it into the app, download the
@@ -31,9 +33,11 @@ Record the choice in `AGENTS.md` ("Images", in "What this project is") and in `0
 
 Read "Images" in `AGENTS.md`, then:
 
-- **Placeholders and real photos:** use the gray placeholder at the right aspect ratio, with a short
-  note of what should go there. Add the photos needed to `04_open_items.md`. Put real photos in
-  `12_design/assets/` when they arrive.
+- **Your own photos:** use the gray placeholder at the right aspect ratio, with a short note of what
+  should go there, and add the photo to `04_open_items.md`. Tell them, the first time: "Drag the
+  photo into the `12_design/assets/` folder (in Finder or File Explorer), or drop it into this chat
+  if your app allows it, and I'll put it in." If they drop it into the chat, save it to
+  `12_design/assets/` yourself. Swap it in, then strike the open item.
 - **Prompts for ChatGPT or Gemini:** write one ready-to-paste prompt per image, in a code block:
   the style lock (below) first, then the subject, then the shape ("square", "portrait 4:5", "wide
   16:9") and "no text, no logos". Give the file name to save it as, for example

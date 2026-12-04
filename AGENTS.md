@@ -21,7 +21,7 @@ will be built, who it is for.]
 **Experience with tools like this:** [new / some / experienced]. Adjust how much you explain.
 **Design Loop:** [ask each time / offer on new pieces only / only when I ask]. Set after the first
 loop (`playbooks/design-loop.md`, "When it runs").
-**Images:** [placeholders and real photos / prompts for ChatGPT or Gemini / my own image tool /
+**Images:** [my own photos / prompts for ChatGPT or Gemini / my own image tool /
 OpenAI API]. Set in setup step 10. When a design needs an image, follow `playbooks/images.md`,
 "When a design needs an image".
 
