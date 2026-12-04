@@ -1,6 +1,6 @@
 {
   "name": "design-loop-and-log",
-  "version": "0.3.3",
+  "version": "0.4.0",
   "private": true,
   "type": "module",
   "description": "A design system and AI design workflow you make your own, for web pages and static ads. Works with Claude Code, Codex and other AI agents that read AGENTS.md.",
@@ -12,7 +12,7 @@
     "url": "https://github.com/solobrandlab/design-loop-and-log.git"
   },
   "scripts": {
-    "setup": "npm install && npx playwright install chromium && node scripts/doctor.mjs",
+    "setup": "npm install && node scripts/setup.mjs",
     "doctor": "node scripts/doctor.mjs",
     "capture": "node scripts/capture.mjs",
     "render": "node scripts/render.mjs",

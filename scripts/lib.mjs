@@ -48,11 +48,38 @@ export function fail(msg, code = 1) {
   process.exit(code);
 }
 
+// The browsers tried for renders, measurements and captures, in order: the one setup downloads,
+// then Google Chrome or Microsoft Edge if already installed. The fallbacks matter on work
+// computers, where the download is often blocked but Chrome or Edge is usually there.
+export const CHROMIUM_OPTIONS = [
+  { label: 'Headless browser from setup', opts: {} },
+  { label: 'Google Chrome (already installed)', opts: { channel: 'chrome' } },
+  { label: 'Microsoft Edge (already installed)', opts: { channel: 'msedge' } },
+];
+
+// Starts Chromium from the first option that works. Returns { browser, label } or { error }.
+export async function startChromium() {
+  let pw;
+  try { pw = await import('playwright'); }
+  catch { return { error: 'packages' }; }
+  for (const o of CHROMIUM_OPTIONS) {
+    try { return { browser: await pw.chromium.launch(o.opts), label: o.label }; }
+    catch {}
+  }
+  return { error: 'browser' };
+}
+
 // Starts a headless browser, with a plain-English message if setup has not been run.
 export async function launch(name = 'chromium') {
   let pw;
   try { pw = await import('playwright'); }
   catch { fail('Playwright is not installed. Run:  npm run setup'); }
+  if (name === 'chromium') {
+    const r = await startChromium();
+    if (r.browser) return r.browser;
+    fail('No browser to render with. Setup could not download its headless browser, and Google\n' +
+      '  Chrome and Microsoft Edge were not found. Run:  npm run doctor  (it says what to try).');
+  }
   const type = pw[name];
   if (!type) fail(`Unknown browser "${name}". Use chromium, webkit or firefox.`);
   try { return await type.launch(); }

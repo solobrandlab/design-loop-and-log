@@ -76,8 +76,11 @@ critics at work.
 - A Mac or a Windows PC.
 - About 1 GB of free space.
 - Node.js (free). The assistant checks for it and walks you through installing it if needed.
-- Optional: an OpenAI API account if you want AI-generated images for mockups (a few cents per
-  image). Setup asks; you can say no or decide later.
+- On a work computer, your company may block some installs or downloads. The assistant will tell
+  you what's blocked and what to try, including what to ask your IT team.
+- Images are up to you: placeholders and your own photos, images you make in ChatGPT or Gemini
+  from prompts the assistant writes, or (optional) an OpenAI API account so it makes them itself,
+  at a few cents per image. Setup asks.
 
 ## After setup
 

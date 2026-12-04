@@ -58,8 +58,8 @@ Each ad is an HTML file at its exact size, using the same `tokens.css` as everyt
 - **4:5 first.** Get it through the checks (and the loop, the first time). Then make 9:16 and 1:1 by
   rearranging, not cropping: 9:16 has room above and below but loses the margins to Meta's
   interface; 1:1 is shorter, so something usually moves beside something else.
-- Images: real photos in `12_design/assets/`, or generated ones (`playbooks/images.md`). Never a
-  stock photo of a person posing as a customer.
+- Images: follow "Images" in `AGENTS.md` and `playbooks/images.md` (real photos in
+  `12_design/assets/`, or generated ones). Never a stock photo of a person posing as a customer.
 - **No invented proof.** No made-up ratings, review counts, client logos or "as seen in".
 - Write `ad-copy.md` for every ad: main text (hook in the first 125 characters), headline (about 40
   characters), description (optional), and the button from Meta's list.

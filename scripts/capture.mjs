@@ -26,6 +26,10 @@ const name = args.one('name', slug(url));
 const out = resolve(process.cwd(), args.one('out', resolve(ROOT, '11_design_direction/captures', name)));
 const TRACKERS = /facebook\.(net|com)\/(tr|signals|en_US\/fbevents)|connect\.facebook|google-analytics\.com|googletagmanager\.com\/gtag|doubleclick\.net|hotjar\.com|clarity\.ms|analytics\.tiktok|snap\.licdn|px\.ads\.linkedin/i;
 
+// Signs that a site showed a bot check or blocked the visit instead of its real page.
+const BOT_CHECK = /verify (that )?you are (a )?human|just a moment|checking your browser|attention required|access denied|are you a robot|unusual traffic|enable javascript and cookies|request blocked|pardon our interruption/i;
+let blocked = false;
+
 const browser = await launch();
 let brand = null;
 try {
@@ -35,8 +39,11 @@ try {
     const ctx = await browser.newContext(contextFor(width));
     await ctx.route('**/*', r => (TRACKERS.test(r.request().url()) ? r.abort() : r.continue()));
     const page = await ctx.newPage();
-    try { await page.goto(url, { waitUntil: 'networkidle', timeout: 45000 }); }
+    let resp = null;
+    try { resp = await page.goto(url, { waitUntil: 'networkidle', timeout: 45000 }); }
     catch { await page.waitForTimeout(3000); }
+    const seen = await page.evaluate(() => ({ title: document.title, text: (document.body?.innerText || '').slice(0, 3000) }));
+    if ([401, 403, 429].includes(resp?.status()) || (seen.text.length < 1500 && BOT_CHECK.test(seen.title + ' ' + seen.text))) blocked = true;
     await page.screenshot({ path: join(dir, 'first-screen.png') });
     await scrollThrough(page, 450);
     await page.waitForTimeout(800);
@@ -108,8 +115,9 @@ try {
 const toHex = c => { const m = String(c).match(/rgba?\((\d+),\s*(\d+),\s*(\d+)(?:,\s*([\d.]+))?\)/); if (!m) return c; const h = '#' + [m[1], m[2], m[3]].map(v => Number(v).toString(16).padStart(2, '0')).join('').toUpperCase(); return m[4] !== undefined && m[4] !== '1' ? `${h} at ${Math.round(m[4] * 100)}%` : h; };
 const rows = (pairs, f = v => v) => pairs.map(([k, n]) => `| ${f(k)} | ${Math.round(n)} |`).join('\n');
 writeFileSync(join(out, 'brand.json'), JSON.stringify(brand, null, 1));
+const BLOCKED_NOTE = 'This site showed a bot check or blocked the visit, so these screenshots and values are probably of that page, not the real one. Ask the person to take screenshots in their own browser and put them in 11_design_direction/screenshots/.';
 writeFileSync(join(out, 'summary.md'), `# Capture: ${name}
-
+${blocked ? `\n> **Warning:** ${BLOCKED_NOTE}\n` : ''}
 ${url}, captured ${brand.capturedAt} at ${brand.width} wide by \`npm run capture\`. Values come from the
 page's computed styles, not from a screenshot. Full detail in \`brand.json\`; screenshots in the width folders.
 
@@ -168,3 +176,4 @@ ${Object.entries(brand.cssVariables).slice(0, 60).map(([k, v]) => `- \`${k}: ${v
 ${brand.logo ? `\`${brand.logo.src}\` (${brand.logo.h}px tall, alt "${brand.logo.alt}")` : 'Not found near the top of the page.'}
 `);
 console.log(`${relative(process.cwd(), join(out, 'summary.md'))}  <- read this first`);
+if (blocked) console.log(`\n  Warning: ${BLOCKED_NOTE}\n`);

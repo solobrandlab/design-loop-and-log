@@ -3,6 +3,22 @@
 What changed in each version of the kit. Newest first. To update a project, see
 `playbooks/new-project.md`, "Updating the kit".
 
+## 0.4.0 (2026-12-04)
+
+Images without an API, and setup that works on work computers.
+
+- **Four ways to get images**, chosen in setup step 10 and saved as "Images" in `AGENTS.md`:
+  placeholders and real photos; prompts the assistant writes for you to use in ChatGPT or Gemini
+  (recommended for most people); the assistant's own image tool, if it has one; or the OpenAI API.
+  `playbooks/images.md` says what to do each time a design needs an image, for each choice.
+- **Chrome and Edge fallback.** If setup can't download its headless browser (often blocked on work
+  networks), renders, measurements and captures use Google Chrome or Microsoft Edge instead.
+  `npm run setup` now carries on when that download fails, and the doctor says which browser is used.
+- **"If setup fails on a work computer"** in `playbooks/setup.md`: blocked internet in the AI app,
+  blocked downloads, certificate errors, no permission to install Node.js, and what to ask IT.
+- **Bot checks.** `npm run capture` warns when a site shows a bot check or blocks the visit, and
+  the goal session asks for the person's own screenshots instead.
+
 ## 0.3.3 (2026-12-04)
 
 Fixes from a full test of a fresh download.

@@ -29,8 +29,9 @@ Send one short message that covers:
 4. What happens after setup: their first real piece gets built and then improved by the Design
    Loop, so they see the whole method work once. After that, the loop is their choice.
 5. What is optional, so they know now and can decide later in step 10:
-   - **Image generation** for mockups. Costs a few cents per image on an OpenAI API account
-     (separate from a ChatGPT subscription). Without it, they use real photos or placeholders.
+   - **How to get images** for mockups: placeholders and real photos, images they make in ChatGPT
+     or Gemini from prompts you write, or (for the best results) a connected OpenAI API account at a
+     few cents per image. They choose in step 10.
    - **Testing on a real phone.**
 6. **Keep a template copy.** Ask: "Is this folder for one specific project or brand? I'd like to keep
    an untouched copy of the kit next to it, so you can start future projects from a clean template.
@@ -51,7 +52,29 @@ Run `node --version`.
   Modules": it isn't needed, so they can leave it unticked. Wait for them.
 - **Node 20 or newer.** Run `npm run setup` (on Windows, `npm.cmd run setup` if PowerShell blocks
   `npm`). It installs one package and a headless browser (about 150 MB, a few minutes), then runs
-  the doctor. Read the doctor's output and fix anything marked NEEDED.
+  the doctor. Read the doctor's output and fix anything marked NEEDED. If the browser download is
+  blocked, the kit uses Google Chrome or Microsoft Edge instead when one is installed; the doctor
+  says which.
+
+**If setup fails on a work computer.** Company laptops and networks often block parts of setup.
+Read the error, then explain the likely cause in plain words and offer the fixes, most likely first:
+
+- **Your AI app blocked the internet** (for example, a command fails with a network error and the
+  app asks for permission, as Codex can). Ask the person to approve network access for that
+  command, then run it again.
+- **The browser download failed or timed out.** Ask whether Google Chrome or Microsoft Edge is
+  installed (Edge comes with every Windows PC). If one is, run `npm run doctor`: it should show OK.
+  If neither is, installing Google Chrome is the simplest fix.
+- **Certificate errors from npm** (`SELF_SIGNED_CERT_IN_CHAIN`, `UNABLE_TO_GET_ISSUER_CERT_LOCALLY`).
+  The company network inspects secure traffic. Ask their IT team for the company's certificate file
+  and set it for Node (`NODE_EXTRA_CA_CERTS=<path to the file>`), or run setup once on a home network
+  or phone hotspot. Never turn certificate checks off.
+- **They aren't allowed to install Node.js.** Their IT team can install the Node.js LTS version, or
+  they can use a personal computer. Show them this message for IT: "I need Node.js LTS and access to
+  registry.npmjs.org to run a design tool locally. It installs nothing outside one project folder."
+- **It still won't work.** The kit can run without its tools: the design system, goals, critics and
+  logs all work, but you can't render or measure. Say so plainly, note it in `00_setup.md`, and ask
+  them for screenshots instead of captures. Critics then judge from screenshots they take.
 
 **Version history (recommended).** Explain: "Version history (a tool called git) saves a checkpoint
 of every file each time we finish something, so you can always see or undo past changes. It stays
@@ -224,10 +247,9 @@ Tick step 9 when they approve.
 **Optional extras.** Ask about each, one line each, and record the answer (on / later / no) in
 `00_setup.md`:
 
-- **Image generation.** "Do you want me to be able to make images for mockups? It costs a few cents
-  per image on an OpenAI API account, and takes about 10 minutes to set up. You can also skip it and
-  use real photos, or make images in the ChatGPT app and drop them into a folder for me." On yes,
-  follow `playbooks/images.md` now.
+- **Images.** Offer the four ways in `playbooks/images.md` ("The four ways to get images"), and
+  recommend writing prompts for ChatGPT or Gemini unless they want the API. Record the choice in
+  `AGENTS.md` ("Images"). If they choose the API, set it up now with `playbooks/images.md`.
 - **Phone testing.** "Do you have an iPhone or Android phone to test designs on?" Note it, and
   point them to `playbooks/phone-testing.md` for later.
 

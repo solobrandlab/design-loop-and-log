@@ -25,7 +25,7 @@ By Ben Young at [Solo Brand Lab](https://solobrandlab.com/), a newsletter for so
 - An AI assistant that can work with files in a folder
 - Node.js (free). Setup checks for it and explains how to install it.
 
-Optional: an OpenAI API account for image generation (`playbooks/images.md`).
+Images: use your own photos, make them in ChatGPT or Gemini from prompts the assistant writes, or optionally connect an OpenAI API account (`playbooks/images.md`).
 
 ## What you get
 

@@ -1,26 +1,51 @@
-# Playbook: image generation (optional)
+# Playbook: images
 
-For you, the AI assistant. Image generation lets you make images for mockups: a hero photo, product
-shots, illustrations. **It is optional.** Everything else in the kit works without it. Walk the
-person through it only if they say yes.
+For you, the AI assistant. How this project gets images for mockups and ads: a hero photo, product
+shots, illustrations. **Everything else in the kit works without generated images.** Setup step 10
+asks how the person wants to get them; this playbook says what each choice means and what to do
+every time a design needs an image.
 
-## First, offer the three options
+## The four ways to get images
 
-Say this in your own words, briefly:
+Ask in plain words, briefly, and recommend 2 to most people:
 
-1. **No image generation.** Use their real photos (best for anything that ships), free stock photos,
-   or the gray placeholders already in the design. Costs nothing.
-2. **Make images by hand in the ChatGPT or Gemini app** (or any image tool they already pay for),
-   download them, and put them in `11_design_direction/generated_images/`. No setup. You can use
-   them in designs from there.
-3. **Let you generate images directly** with the OpenAI API. About 10 minutes to set up. Billed per
-   image, roughly 1 cent (low quality, for testing ideas) to about 25 cents (high quality, large).
-   Current prices: https://openai.com/api/pricing
+1. **Placeholders and real photos.** Gray placeholders until they send real photos (best for
+   anything that ships) or pick free stock photos. Costs nothing.
+2. **I write the prompt, you make the image in ChatGPT or Gemini** (or any image app they already
+   use). Free with a subscription they probably have. No setup. You write a complete prompt in
+   their brand's style and the file name to save it as; they paste it into the app, download the
+   image, and drop it into `11_design_direction/generated_images/`.
+3. **Your own image tool.** Only offer this if you, the assistant, really have a built-in image
+   generation tool in this app. Check your own tools; don't guess. Claude, Claude Code and Cursor
+   can't make photographic images (you can still draw simple SVG icons and shapes in any mode).
+4. **Connect the OpenAI API** so you make images directly. The best quality and fully hands-off.
+   About 10 minutes to set up. Billed per image, roughly 1 cent (low quality, for testing ideas) to
+   about 25 cents (high quality, large). Current prices: https://openai.com/api/pricing. If they
+   already pay for another image service with an API (Google, Replicate, fal and others), see
+   "Other image services" at the end.
 
-If they choose 3, continue. If they use another service with an API (Higgsfield, Google, Replicate,
-fal and others), see "Other image services" at the end.
+Record the choice in `AGENTS.md` ("Images", in "What this project is") and in `00_setup.md` step
+10. They can change it any time: update `AGENTS.md` when they do.
 
-## Setting up the OpenAI API (option 3)
+## When a design needs an image
+
+Read "Images" in `AGENTS.md`, then:
+
+- **Placeholders and real photos:** use the gray placeholder at the right aspect ratio, with a short
+  note of what should go there. Add the photos needed to `04_open_items.md`. Put real photos in
+  `12_design/assets/` when they arrive.
+- **Prompts for ChatGPT or Gemini:** write one ready-to-paste prompt per image, in a code block:
+  the style lock (below) first, then the subject, then the shape ("square", "portrait 4:5", "wide
+  16:9") and "no text, no logos". Give the file name to save it as, for example
+  `generated_images/hero-mug.png`. Put the placeholder in the design meanwhile, and swap the image in
+  when it arrives. Record the prompt in a `.txt` file beside the image name, as the script does.
+- **Your own image tool:** use it with the same prompt (style lock first), save the result to
+  `11_design_direction/generated_images/` with a `.txt` record, and never overwrite an image.
+- **OpenAI API:** `npm run image` (see "Using it" below).
+
+In every mode, the rules at the end of "Using it" apply: no fake customers, no generated proof.
+
+## Setting up the OpenAI API (option 4)
 
 Go one step at a time and wait for "done" after each.
 
@@ -59,7 +84,8 @@ step and test again.
 **Which model.** Leave `IMAGE_MODEL` blank in `.env` and the script always uses the newest image
 model on their account. To pin one, set `IMAGE_MODEL=` to a name from `--list-models`.
 
-Note the result in `00_setup.md` and run `npm run doctor`: image generation shows OK.
+Note the result in `00_setup.md`, set "Images" in `AGENTS.md` to the OpenAI API, and run
+`npm run doctor`: "Image API" shows OK.
 
 ## Keeping images consistent: the style lock
 
@@ -73,9 +99,13 @@ in front of every prompt. Draft it from the design system and show it to them. I
 - Lens and finish (shallow depth of field, matte, fine grain).
 - The hard nos: no text, no logos, no faces of real people, nothing that looks like a real customer.
 
-Then: make three or four images at `--quality low` without the lock, then with it, and compare.
-Tune the lock until one image is right; save that one as `image_style/anchor.png` (it is sent as a
-reference with every later image). Only then make final images at high quality.
+Then, with the API: make three or four images at `--quality low` without the lock, then with it,
+and compare. Tune the lock until one image is right; save that one as `image_style/anchor.png` (it
+is sent as a reference with every later image). Only then make final images at high quality.
+
+With ChatGPT or Gemini: once one image is right, ask them to keep using the same chat for the rest
+of the set, or to attach that image to new chats as a style reference. Save it as
+`image_style/anchor.png` too.
 
 ## Using it
 

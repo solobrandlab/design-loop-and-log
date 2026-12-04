@@ -4,7 +4,7 @@
 import { existsSync, readFileSync } from 'node:fs';
 import { resolve } from 'node:path';
 import { spawnSync } from 'node:child_process';
-import { ROOT, loadEnv } from './lib.mjs';
+import { ROOT, loadEnv, startChromium } from './lib.mjs';
 
 const win = process.platform === 'win32';
 const rows = [];
@@ -19,14 +19,13 @@ let browserOk = false;
 if (!existsSync(pwDir)) add('NEEDED', 'Project packages', 'Not installed. Run: npm run setup');
 else {
   add('OK', 'Project packages', 'installed');
-  try {
-    const { chromium } = await import('playwright');
-    const b = await chromium.launch();
-    await b.close();
+  const r = await startChromium();
+  if (r.browser) {
+    await r.browser.close();
     browserOk = true;
-    add('OK', 'Headless browser (Chromium)', 'renders and measurements will work');
-  } catch {
-    add('NEEDED', 'Headless browser (Chromium)', 'Not installed. Run: npx playwright install chromium');
+    add('OK', 'Browser for renders', `${r.label}: renders, measurements and captures will work`);
+  } else {
+    add('NEEDED', 'Browser for renders', 'None found. Run: npx playwright install chromium. If that download is blocked (common on work networks), installing Google Chrome or Microsoft Edge works too. See playbooks/setup.md, "If setup fails on a work computer".');
   }
 }
 
@@ -40,8 +39,8 @@ if (git.status === 0) {
 
 loadEnv();
 const hasEnv = existsSync(resolve(ROOT, '.env'));
-if (process.env.OPENAI_API_KEY) add('OK', 'Image generation (optional)', `OpenAI key found${process.env.IMAGE_MODEL ? ', model ' + process.env.IMAGE_MODEL : ', newest image model will be used'}. Test with: npm run image -- --test`);
-else add('OFF', 'Image generation (optional)', hasEnv ? '.env exists but OPENAI_API_KEY is empty. See playbooks/images.md.' : 'Off. To turn it on, see playbooks/images.md.');
+if (process.env.OPENAI_API_KEY) add('OK', 'Image API (optional)', `OpenAI key found${process.env.IMAGE_MODEL ? ', model ' + process.env.IMAGE_MODEL : ', newest image model will be used'}. Test with: npm run image -- --test`);
+else add('OFF', 'Image API (optional)', hasEnv ? '.env exists but OPENAI_API_KEY is empty. See playbooks/images.md.' : 'Not connected (optional). Images can come from your photos or from ChatGPT or Gemini instead. See playbooks/images.md.');
 
 let version = '?';
 try { version = readFileSync(resolve(ROOT, 'VERSION'), 'utf8').trim(); } catch {}

@@ -13,7 +13,7 @@ all, spread over as many sessions as you like.
 - [ ] 7. **Goals and the bar, signed off.** Measurable goals in `12_design/goals.md` and the quality bar in `12_design/bar.md`, drafted with you and approved by you.
 - [ ] 8. **Design system filled in.** `12_design/design-system.md` and `tokens.css`, every value with a source.
 - [ ] 9. **A sample in your brand.** `12_design/specimen.html` (and the ad template, if your first piece is an ad) in your brand, rendered and approved by you.
-- [ ] 10. **Optional extras and house rules.** Image generation, phone testing: on, later, or no. Your writing and design pet peeves recorded.
+- [ ] 10. **Optional extras and house rules.** How to get images (placeholders, ChatGPT or Gemini, your assistant, or the API), phone testing. Your writing and design pet peeves recorded.
 - [ ] 11. **Wrapped up.** Logs written, next-session prompt ready, checkpoint saved. Your first piece is next, with one run of the Design Loop.
 
 ## Notes from setup

@@ -21,6 +21,9 @@ will be built, who it is for.]
 **Experience with tools like this:** [new / some / experienced]. Adjust how much you explain.
 **Design Loop:** [ask each time / offer on new pieces only / only when I ask]. Set after the first
 loop (`playbooks/design-loop.md`, "When it runs").
+**Images:** [placeholders and real photos / prompts for ChatGPT or Gemini / my own image tool /
+OpenAI API]. Set in setup step 10. When a design needs an image, follow `playbooks/images.md`,
+"When a design needs an image".
 
 ## How to talk to the person
 
@@ -72,7 +75,7 @@ Read the playbook before doing the task. Each says when it applies.
 | Any new piece: a new page, a website, ads, anything not designed yet | `playbooks/goal-session.md`, before designing |
 | "Design loop", "run the critics", "loop this", "quick review", improving a piece until it passes | `playbooks/design-loop.md` (critic texts in `playbooks/critic-briefs.md`) |
 | Ads: "make ads", Meta, Facebook, Instagram, Stories, Reels, a social post or banner | `playbooks/ads.md` |
-| Image generation, "make an image", turning images on | `playbooks/images.md` |
+| Any image: "make an image", a hero photo, changing how images are made | `playbooks/images.md` |
 | Testing on iPhone, Android, Safari | `playbooks/phone-testing.md` |
 | A new page, a new client, a new project, keeping a template copy | `playbooks/new-project.md` |
 
@@ -93,7 +96,7 @@ Run from this folder. On Windows, if PowerShell says running scripts is disabled
 | `npm run measure -- <page> [width] --mark "<selector>"` | Measures a page against section 13 of the design system. |
 | `npm run measure -- <ad> --size 1080x1350` | Measures an ad: text sizes in the feed, text cover, safe zones, edges, contrast (section 19). |
 | `npm run serve` | Serves the folder at http://127.0.0.1:8765: a clickable list of files, and the sample page. |
-| `npm run image -- <name> "<prompt>"` | Optional image generation (`playbooks/images.md`). |
+| `npm run image -- <name> "<prompt>"` | Image generation, only if the OpenAI API is connected (`playbooks/images.md`). |
 
 ## How to work here
 

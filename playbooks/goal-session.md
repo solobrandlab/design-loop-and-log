@@ -59,6 +59,10 @@ For each reference:
   `npm run measure -- <url> 390 --mark "<its main button>"` and the same at 1440. Note the numbers
   that matter: where the main button starts, the headline size, how many type sizes are on the
   first screen, how tall the page is.
+- **If a capture shows a bot check** ("Verify you are human", "Just a moment", "Access denied"; the
+  capture command warns when it sees one) or the page needs a login: the site blocks automated
+  browsers. Ask the person to take screenshots in their own browser (the whole page if they can, at
+  phone and desktop width) and drop them in `11_design_direction/screenshots/`. Work from those.
 - Ads and anything else: save a screenshot to `11_design_direction/screenshots/` and read it
   yourself: how big the headline is compared with the whole ad, how many separate pieces of text,
   where the logo sits, how much of the ad is text.
